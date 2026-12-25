@@ -1,0 +1,15 @@
+L10_2_1={1:"Parece sellada por una fuerte magia.\\p ",}
+L10_2_2={1:"El sello de la puerta se ha roto.\\p ",}
+L10_2_3={1:"Sara",2:"Hay una magia peculiar que emana de lo que hay al fondo...\\p",}
+L10_3_1={1:"Se oye el sonido de una cerradura\nde alguna sala al abrirse.\\p",2:"Sara",3:"Esto no puede acabar aqui.\\p ",}
+L10_3_2={1:"Una mirada siniestra y maligna\nobserva al aventurero.\\p",2:"De repente! El dueño de esa mirada\nsalta sobre el aventurero!\\p",}
+L10_4_1={1:"Se oye el sonido de una cerradura\nde alguna sala al abrirse.\\p",2:"Sara",3:"Ojala esto termine ya...\\p",}
+L10_5_1={1:"Se oye el sonido de una cerradura\nde alguna sala al abrirse.\\p",2:"Sara",3:"Tenemos PV suficientes?\\p ",}
+L10_6_1={1:"Se oye el sonido de una cerradura\nde alguna sala al abrirse.\\p",2:"Sara",3:"Aun no hemos llegado\na donde esta ese mago?\\p",}
+L10_7_1={1:"La enorme y siniestra maquina que tenemos delante\nesta detenida.\\p",2:"El aventurero pulsa un boton\ndel aparato.\\p",}
+L10_7_2={1:"Delante de nosotros, una enorme y siniestra maquina\nsigue creando monstruos uno tras otro.\\p",}
+L10_7_3={1:"Sara",2:"Que es esta maquina tan repugnante?\nSera que los monstruos de la cueva\nsalen de esta maquina?!\\p",3:"Sara",4:"Entonces los monstruos no venian de fuera,\nsino que se creaban desde el fondo de la cueva...\nNo me lo esperaba.\\p",}
+L10_7_4={1:"El aparato tiene muchos botones.\nEl aventurero los pulsa todos al azar.\\p",}
+L10_7_5={1:"Sorprendentemente, la maquina detenida\nvuelve a ponerse en marcha!\\p",}
+L10_7_6={1:"Sorprendentemente, la maquina se ha detenido!\\p ",}
+L10_8_1={1:"Desde algun lugar de la mazmorra resuena una voz grave.\\p",2:"'Os advierto de nuevo. Si quereis volver,\n   es ahora. La temeridad no es lo mismo que el valor.'\\p",3:"Sara",4:"Estais listos?\\p ",}

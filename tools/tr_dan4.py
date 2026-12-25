@@ -1,0 +1,15 @@
+D1_25_1={1:"En la pared hay una placa incrustada,\ncon lo siguiente grabado.\\p",2:"'Norte es sur,\n   este es oeste.'\\p",}
+D1_25_2={1:"Sara",2:"Sera una pista para el mecanismo de mas adelante?\nNorte es sur, este es oeste...\\p",3:"Sara",4:"Esto debe ser solo un calentamiento.\nSigamos avanzando.\\p",}
+D1_26_1={1:"La puerta se ha desbloqueado automaticamente.\\p ",}
+D1_26_2={1:"La puerta parece estar cerrada con llave.\\p",2:"Pero no se ve ningun ojo de cerradura.\\p",3:"Quiza haya un interruptor en algun otro lugar?\\p",}
+D2_1_1={1:"Por el suelo hay muchas piedrecitas,\nde una roca distinta a la de las paredes.\\p",2:"Sara",3:"Hay algo que te preocupe?\\p ",}
+D2_2_1={1:"Sara",2:"Que es esto? Que pasa?!\\p ",}
+D2_2_2={1:"Sara",2:"Uf, si nos aplastase eso,\nnos quedariamos hechos papilla.\\p",3:"Sara",4:"A partir de ahora avancemos\nun poco mas despacio.\\p",}
+D2_3_1={1:"Delante de nosotros se mueve lentamente,\nde lado a lado, una enorme guadaña, como el pendulo de un reloj.\\p",}
+D2_4_1={1:"De repente se oye en la mazmorra\nel sonido de un engranaje girando.\\p",}
+D2_4_2={1:"Sara",2:"Y ahora que pasa?\\p ",}
+D2_4_3={1:"Sara",2:"Sera que este suelo activa la puerta?\\p",}
+D2_5_1={1:"Hueco libre\\p ",}
+D2_6_1={1:"Hueco libre\\p ",}
+D2_7_1={1:"Sara",2:"Hay algo escrito en la puerta...\nA ver, a ver...\\p",3:"Sara",4:"'Quien quiera pasar, que llame tres veces'.\nSuena a orden, qué desagradable.\nEs una charla bastante fuera de lugar en esta cueva.\\p",5:"Sara",6:"Seguro que es algo que dejaron\nlos monjes cuando la usaban de entrenamiento.\nQue hacemos?\\p",}
+D2_8_1={1:"Monje guerrero",2:"Vaya falta de educacion.\\p ",3:"Monje guerrero",4:"Hay que obedecer a los mayores.\nCon esa actitud no podreis avanzar\nen una mazmorra llena de peligros.\\p",5:"Monje guerrero",6:"Por suerte, esta vez no hay trampas,\nasi que no ha pasado nada.\\p",}

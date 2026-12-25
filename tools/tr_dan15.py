@@ -1,0 +1,15 @@
+P12_4_1={1:"En la pared hay una placa de plata incrustada,\ngrabada con lo siguiente.\\p",2:"'Cuando el equilibrio entre la mano izquierda y la derecha\n   se mantenga en todas las rocas,\n   tras dos semanas y cuatro dias el sello se abrira.'\\p",}
+P12_5_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido,\ncon una linea vertical grabada.\\p",}
+P12_6_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido,\ncon tres lineas verticales grabadas.\\p",}
+P12_7_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido,\ncon cinco lineas verticales grabadas.\\p",}
+P12_8_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido,\ncon seis lineas verticales y encima una linea horizontal grabadas.\\p",}
+P12_9_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido.\\p",3:"En ella, ademas de seis lineas verticales\ny una linea horizontal encima, hay cuatro lineas verticales grabadas.\\p",}
+P12_10_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido,\ncon cuatro lineas verticales grabadas.\\p",}
+P12_11_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido,\ncon seis lineas verticales grabadas.\\p",}
+P12_12_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido.\\p",3:"En ella, ademas de seis lineas verticales\ny una linea horizontal encima, hay una linea vertical grabada.\\p",}
+P12_13_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido.\\p",3:"En ella, ademas de seis lineas verticales\ny una linea horizontal encima, hay tres lineas verticales grabadas.\\p",}
+P12_14_1={1:"Bajo los pies hay algo que parece un interruptor.\\p",2:"En la pared tambien hay una placa de cobre corroido.\\p",3:"En ella, ademas de seis lineas verticales\ny una linea horizontal encima, hay cinco lineas verticales grabadas.\\p",}
+P12_15_1={1:"Aqui la roca esta atascada. Parece imposible moverla.\\p",}
+P12_16_1={1:"Desde algun lugar, una voz resuena directamente en la cabeza.\\p",2:"'Muestra tu respuesta.'\\p ",}
+P12_17_1={1:"Desde algun lugar, una voz resuena directamente en la cabeza.\\p",2:"'El equilibrio entre la mano izquierda y la derecha no es correcto.'\\p ",}
+P12_18_1={1:"Desde algun lugar, una voz resuena directamente en la cabeza.\\p",2:"'El equilibrio entre la mano izquierda y la derecha es la prueba del que es justo.'\\p ",}

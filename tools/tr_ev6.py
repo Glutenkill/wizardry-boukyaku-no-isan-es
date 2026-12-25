@@ -1,0 +1,35 @@
+G1={
+1:"En la capilla del templo se ha reunido una multitud\npara escuchar las palabras del arzobispo Borel.\\p",
+3:"Sara",4:"Va a empezar el discurso\ndel arzobispo Borel.\\p",
+7:"Miu",8:"Shh! Silencio, por favor.\\p ",
+}
+G2={
+1:"Borel",2:"Ejem... queridos fieles.\nEscuchad relajados.\nSera un discurso algo largo.\\p",
+3:"Borel",4:"Quiza ya lo habeis notado:\nhoy Habarefu rebosa vida como nunca.\\p",
+5:"Borel",6:"Esto ha sido posible gracias a la investigacion\ndel ejercito de monjes de Habarefu sobre\nel 'Manantial de vida'...\\p",
+7:"Borel",8:"...y a la colaboracion de los aventureros,\nque dia y noche han ayudado a investigar\nel 'Manantial de vida'.\\p",
+9:"Sara",10:"Nosotras tambien colaboramos,\npero no mencionan\nla cueva del agua amarga...\\p",
+13:"Borel",14:"Originalmente, los dioses habian dado\nmuchas bendiciones a la tierra.\\p",
+15:"Borel",16:"Pero aquello que perjudica a los humanos...\\p ",
+17:"Borel",18:"Los llamados monstruos, en las profundidades\ndel oscuro laberinto, habian robado esas bendiciones.\nEso ha quedado claro.\\p",
+19:"Borel",20:"Pero! El otro dia logramos\nrecuperarlas de manos de los monstruos.\\p",
+21:"Borel",22:"A partir de ahora, los cultivos de esta tierra\nmaduraran mas ricos y las enfermedades disminuiran...\\p",
+23:"Borel",24:"Podremos vivir aun mas felices.\\p",
+25:"Borel",26:"Bien... debemos seguir investigando\nel 'Manantial de vida'.\\p",
+27:"Borel",28:"Como sabeis, en el mundo aun hay\nmuchas personas que sufren la pobreza.\\p",
+29:"Borel",30:"Para salvarlas, debemos esforzarnos\nen recuperar la fuerza sellada en la tierra.\\p",
+31:"Borel",32:"Por eso, manana este templo\ncerrara sus puertas.\\p",
+33:"Borel",34:"Es para realizar una gran ceremonia\npara sellar el poder maldito de los monstruos,\nque aun echa raices en lo profundo.\\p",
+35:"Borel",36:"Por ello, lamento pedirlo, pero\npodriais evitar entrar en el 'Manantial de vida' manana?\\p",
+37:"Borel",38:"Cuando la ceremonia tenga exito,\nla investigacion del 'Manantial de vida'\nsera mas eficiente...\\p",
+39:"Borel",40:"Ademas, tenemos previsto\nreducir el precio de las ceremonias y curaciones del templo.\\p",
+41:"Borel",42:"Que este carnaval recupere los favores de los dioses\nde las manos de los odiados monstruos...\\p",
+43:"Borel",44:"Que sirva de cimiento para la prosperidad del mundo!\\p ",
+}
+G3={
+1:"Sara",2:"Pensaba que hablaria de nosotras,\npero solo ha hablado del 'Manantial de vida'.\\p",
+3:"Miu",4:"Pero incluso nosotras notamos\nclaramente que la ciudad rebosa de energia.\\p",
+5:"Sara",6:"Esto debe ser el poder de las venas del dragon.\\p ",
+7:"Miu",8:"Me han contado unos aventureros que un grupo\nvolvio del 'Manantial de vida' con un nuevo hallazgo\nsobre las venas del dragon.\\p",
+9:"Sara",10:"Ya veo... Entonces la maquina magica que\ndetuvimos no tenia nada que ver con las venas del dragon?\\p",
+}

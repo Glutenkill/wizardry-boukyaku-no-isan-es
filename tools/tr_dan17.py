@@ -1,0 +1,14 @@
+R13_1_1={1:"Hueco libre\\p ",}
+R13_2_1={1:"La Llave que Rie me habla.\\p ",2:"Llave que Rie",3:"Tengo algo que deciros.\nTengo a alguien que no me cae bien.\nCon ese no hablare jamas.\\p",4:"Llave que Rie",5:"Bueno, avancemos sin que los monstruos\nnos descubran.\\p",}
+R13_3_1={1:"Es una estatua de aspecto misterioso.\nAlrededor de la estatua hay una pequeña separacion,\ny parece que se puede girar.\\p",}
+R13_3_2={1:"Se oye un ruido metalico, como un clic,\nen algun lugar.\\p",}
+R13_3_3={1:"No parece que ocurra nada en especial.\\p ",}
+R13_4_1={1:"La estatua de la diosa reza en silencio.\\p ",2:"Esta estatua de la diosa no esta tan erosionada\ncomo la que habia en el primer sotano.\\p",3:"Brilla hermosa, como si alguien\nla cuidara con esmero.\\p",4:"De repente, una voz resuena directamente en la cabeza.\\p",5:"'Lo que ahora vais a hacer\n   es defender nuestra dignidad.\n   Seguid por el camino correcto.'\\p",}
+R13_4_2={1:"La hermosa estatua de la diosa\nreza en silencio.\\p",}
+R13_5_1={1:"Parece estar sellada por una fuerte magia.\\p",}
+R13_5_2={1:"El sello de la puerta se ha roto.\\p ",}
+R13_6_1={1:"Cuerpo a cuerpo!\\p ",2:"Oh! @heroname, aqui estabais!\\p",3:"Quade",4:"En realidad, la ciudad de Habarefu\nesta en un estado terrible!\\p",5:"Quade",6:"Los monjes solos no podemos hacer nada,\npor eso pedimos la ayuda de los aventureros!\\p",7:"Quade",8:"Podeis ayudarnos?!\\p ",}
+R13_6_2={1:"Quade",2:"Como se esperaba de @heroname!\nCreer en las palabras de un simple monje...\nSois demasiado ingenuo.\\p",8:"???",9:"Ahora os llevare al infierno!\\p",}
+R13_7_1={1:"Quade",2:"Como se esperaba de @heroname!\nPues os llevare yo mismo a la ciudad de Habarefu.\\p",3:"Quade empieza a recitar\nun extraño conjuro!\\p",}
+R13_8_1={1:"Quade",2:"Como se esperaba de @heroname!\nNo os dejais enganar tan facilmente.\\p",8:"???",9:"Entonces os llevare yo al infierno!\\p",}
+R13_9_1={1:"???",2:"Jajajajaja... Como se esperaba de @heroname...\nNo puedo ganaros... no puedo...\\p",}

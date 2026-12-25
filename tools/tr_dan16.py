@@ -1,0 +1,15 @@
+Q12_19_1={1:"La puerta parece sellada por una fuerza misteriosa.\\p",}
+Q12_19_2={1:"El sello de la puerta se ha roto.\nAhora parece que podemos seguir avanzando.\\p",}
+Q12_20_1={1:"Es una estatua de un guerrero con cabeza de dragon.\nEsta es la estatua rara?\nA simple vista parece una estatua corriente.\\p",}
+Q12_21_1={1:"???",2:"Oye, tu. Encantada.\\p",3:"Desde muy cerca se oye una voz clara,\npero no se ve a nadie.\\p",4:"???",5:"Soy yo, el que ahora sostienes en tu mano.\nMe llaman 'la Llave que Rie'.\\p",6:"Llave que Rie",7:"Si me has tomado en tus manos, es que\nvas a enfrentarte a alguna dificultad.\\p",8:"Llave que Rie",9:"Yo ire contigo.\\p",}
+Q12_22_1={1:"Hueco libre\\p ",}
+Q12_23_1={1:"Por toda la mazmorra resuena una gran carcajada.\\p",2:"Llave que Rie",3:"Jajajajaja! ...Perdon por el escandalo.\\p",4:"Llave que Rie",5:"Es que soy una Llave que Rie,\nasi que no puedo evitarlo.\\p",6:"Llave que Rie",7:"Bueno, avancemos sin que los monstruos\nnos descubran.\\p",8:"El mango de la 'Llave que Rie' se ha vuelto un poco frio.\\p",}
+Q12_24_1={1:"Desde algun lugar, una voz resuena directamente en la cabeza.\\p",2:"'Muestra tu respuesta.'\\p ",}
+Q12_24_2={1:"'Es el primero el Do?'\\p ",}
+Q12_24_3={1:"No se escucha con claridad la voz en la cabeza.\\p",}
+Q12_24_4={1:"'Es el primero el Fa?'\\p ",}
+Q12_24_5={1:"'Es el siguiente el Sol?'\\p ",}
+Q12_24_6={1:"'Es el ultimo el Sa?'\\p ",}
+Q12_24_7={1:"'Seguid por el camino correcto.'\\p ",}
+Q12_24_8={1:"El sello de la puerta parece haberse roto.\\p ",}
+Q12_24_9={1:"La voz se ha cortado. Parece que me he equivocado.\\p ",}

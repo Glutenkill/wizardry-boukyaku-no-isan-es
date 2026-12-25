@@ -1,0 +1,11 @@
+Y18_1_1={1:"Parece la misma maquina rota que vimos en el sotano 7 de la 'Cuña del dragon de barro',\npero aqui se nota mas deteriorada.\\p",2:"Los aventureros la examinan manteniendose alerta,\npero parece que sigue detenida.\\p",3:"Asi, quieta, tiene incluso un aire\nde lapida.\\p",4:"Como dijo Humpty, esta maquina\nno parece haber sido creada por el mago.\\p",}
+Y18_2_1={1:"De repente se oye una voz muy fuerte cerca.\\p ",2:"Llave que Rie",3:"Oiga, espere un momento.\nYo no quiero viajar con alguien como usted.\\p",4:"???",5:"Esa voz!!\nEres la 'Llave Risueña'!\\p",6:"Llave que Rie",7:"Se dice 'Llave que Rie'.\nYo no puedo soportar las partes vulgares de la 'Llave Furiosa' como tu.\\p",8:"Llave Furiosa",9:"Venga, somos la misma llave.\nViajar juntos como antes\nno esta nada mal.\\p",10:"La 'Llave que Rie' se queda callada...\\p",11:"Me preocupa un poco si seremos capaces\nde usar bien estas llaves de ahora en adelante.\\p",}
+Y18_5_1={1:"Delante de nosotros, la enorme y siniestra maquina\nsigue creando monstruos uno tras otro.\\p",2:"El aventurero pulsa a lo loco\nlos botones.\\p",}
+Y18_5_2={1:"Sorprendentemente, la maquina se ha detenido!\\p ",2:"En algun lugar de la sala se oye\nun ruido metalico.\\p",}
+Y18_5_3={1:"La enorme y siniestra maquina que tenemos delante\nesta detenida.\\p",2:"El aventurero pulsa un boton\ndel aparato.\\p",}
+Y18_5_4={1:"Sorprendentemente, la maquina detenida\nvuelve a ponerse en marcha!\\p ",}
+Y18_8_1={1:"La puerta parece sellada por una fuerza misteriosa.\\p",}
+Y18_8_2={1:"El sello de la puerta se ha roto.\\p ",}
+Y18_9_1={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Lo derecho se vuelve izquierdo,\n   lo izquierdo se vuelve derecho.'\\p",}
+Z19_1_1={1:"En la pared hay una placa dorada incrustada,\ngrabada con lo siguiente.\\p",2:"'Todas las rocas abren todos los caminos.'\\p",}
+Z19_2_1={1:"La puerta parece sellada por una fuerza misteriosa.\\p",}

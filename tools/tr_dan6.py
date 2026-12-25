@@ -1,0 +1,10 @@
+F3_4_1={1:"Sara",2:"Otra vez aqui...\\p ",3:"Sara",4:"Ahi viene! Cuidado!\\p",}
+F4_1_1={1:"En la puerta hay una placa metalica de brillo extraño,\ngrabada con letra antigua lo siguiente.\\p",2:"'El guardian, con poder absoluto,\n   expulsara a los intrusos.'\\p",}
+F4_1_2={1:"Sara",2:"Una amenaza? En un lugar de entrenamiento como este,\nque amenaza va a haber?\\p",3:"Sara",4:"Quiza sea un monje guerrero que nos persiga.\\p ",}
+F4_2_1={1:"Sara",2:"Uf! Uf! Este enemigo es demasiado fuerte\npara nosotros.\\p",3:"Sara",4:"Pasemos sin molestarlo,\nsin despertar su atencion.\\p",}
+F4_3_1={1:"Sara",2:"Ese gigante no hay quien lo venza...\nQue hacemos?\\p",3:"Sara",4:"Supongo que lo unico que podemos hacer\nes evitar que nos atrape.\\p",}
+F4_5_1={1:"Sara",2:"Otra vez ese gigante...\\p ",3:"Sara",4:"Ahora nos persigue! Hay que huir!\\p",5:"Sara",6:"Nos ha visto! Sabe que estamos aqui!\\p",}
+F4_7_1={1:"Sara",2:"Esto es bastante molesto.\nLos monjes guerreros lo usaban para entrenar?\nO hay algo mas...?\\p",}
+F5_1_1={1:"Sara",2:"Parece que hay algo por alli.\nVamos a echar un vistazo.\\p",}
+F5_2_1={1:"Sara",2:"Ay! Ay! Me arrastra la corriente!\nAyudadme!\\p",}
+F5_3_1={1:"Sara",2:"Ay! Ay! Y ahora que pasa?!\\p",3:"Sara",4:"Aaaaah!\\p ",}

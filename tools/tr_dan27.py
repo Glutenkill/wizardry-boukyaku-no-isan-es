@@ -1,0 +1,15 @@
+E25_6_1={1:"La puerta parece sellada por una fuerza misteriosa.\\p",}
+E25_6_2={1:"El sello de la puerta se ha roto.\\p ",}
+E25_7_1={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"La 'Joya Azul' comenzo a brillar.\\p ",4:"El aventurero alzo la 'Joya Azul'\nhacia la pared.\\p",10:"De algun lugar se oye un sonido grave,\ncomo un zumbido sordo.\\p",}
+E25_7_2={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"Pero no sucedio nada.\\p ",}
+E25_8_1={1:"La puerta parece sellada por una fuerza misteriosa.\\p",}
+E25_8_2={1:"El sello de la puerta se ha roto.\\p ",}
+E25_9_1={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"La 'Joya Negra' comenzo a brillar.\\p ",4:"El aventurero alzo la 'Joya Negra'\nhacia la pared.\\p",10:"De algun lugar se oye un sonido grave,\ncomo un zumbido sordo.\\p",}
+E25_9_2={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"Pero no sucedio nada.\\p ",}
+E25_10_1={1:"La puerta parece sellada por una fuerza misteriosa.\\p",}
+E25_10_2={1:"El sello de la puerta se ha roto.\\p ",}
+E25_11_1={1:"Desde el otro lado de la puerta llega una presion asesina\ncomo nunca antes habiamos sentido.\\p",}
+E25_12_1={1:"En la sala se arremolina una presion asesina enorme.\\p",2:"Una persona normal podria perder la vida solo por esta presion.\\p",3:"Mientras libera esa presion asesina,\nla criatura que tenemos delante nos habla directamente en la cabeza,\ncomo si nos estuviera evaluando.\\p",4:"???",5:"Hmm... habeis llegado hasta aqui.\nCada vez viene mas gente.\nQuiza se abrio algun agujero...\\p",6:"???",7:"Yo soy Dagon... Os ha gustado\nmi hospitalidad?\\p",8:"Dagon",9:"Y bien, sabeis donde habeis puesto el pie?\\p",10:"Dagon",11:"Este es mi terreno de caza.\nCuantos clanes dragon he derribado aqui...\\p",12:"Dagon",13:"Yo mismo pondre a prueba\nla vasija de tu alma.\\p",}
+E25_12_2={1:"Dagon",2:"Otra vez aqui? Bien, como quieras.\nYo mismo pondre a prueba la vasija de tu alma.\\p",}
+E25_13_1={1:"Dagon",2:"Ya veo... si luchamos a vida o muerte,\nlo entendere todo.\\p",3:"Dagon",4:"Toma, te dare esto.\\p ",}
+E25_13_2={1:"Dagon",2:"Con esto, cuando quieras, podre\nenfrentarme a ti aqui mismo.\\p",3:"Dagon",4:"Tambien recuerdo con claridad\ncuando luche contra los clanes dragon.\\p",5:"Dagon",6:"Disfrute de nuestra pelea.\nHoy estoy de buen humor. Usalo.\\p",}
