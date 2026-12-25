@@ -1,0 +1,17 @@
+B21_1_1={1:"Donde estamos? Sin duda es el interior de un calabozo.\\p",2:"El aire, muy frio, nos va robando poco a poco el calor del cuerpo.\nComo si estuviesemos bajo el agua.\\p",3:"En la penumbra del calabozo, apenas sentimos resistencia al movernos,\npero el aire humedo se nos pega al cuerpo.\\p",4:"De repente, una voz resuena directamente en la cabeza.\\p ",6:"???",7:"Bienvenido al 'Santuario del dios del mar'...\nYo os dare la mejor hospitalidad.\nDescansad a gusto.\\p",}
+B21_2_1={1:"Una escalera que sube...\\p ",2:"Quiza esta conectada con el mundo exterior.\\p",}
+B21_3_1={1:"En algun lugar se oye el sonido de un cerrojo\nque se abre.\\p",}
+B21_4_1={1:"La puerta parece sellada por una fuerza misteriosa.\\p",}
+B21_4_2={1:"El sello de la puerta se ha roto.\\p ",}
+B21_5_1={1:"Desde el otro lado de la puerta, un aire pesado\nnos sube desde los pies por todo el cuerpo.\\p",}
+B21_6_1={1:"Solo hay una estatua de piedra en la sala.\nPero el aire pesado que sentimos tras la puerta\nprocede claramente de esa estatua.\\p",2:"De repente, la estatua se convierte en un monstruo!\nApenas tenemos tiempo de prepararnos para el combate!\\p",}
+B21_8_1={1:"???",2:"Donde... estoy...?\\p ",}
+B21_8_2={1:"???",2:"Una presa tras tanto tiempo...\\p ",8:"???",9:"Este es mi terreno de caza.\nEl lugar donde los clanes dragon\nvinieron a desafiarme una y otra vez... y donde desaparecieron.\\p",10:"???",11:"Tu tambien vienes a desafiarme?\nSi lo deseas, te dare una buena lucha.\\p",12:"???",13:"Yo mismo pondre a prueba\nla vasija de tu alma.\\p",}
+B22_1_1={1:"Desde el otro lado de la puerta se siente una ligera presion asesina.\nPero quiza no sea para tanto...\\p",}
+B22_2_1={1:"Solo hay una estatua de piedra en la sala.\nLa leve presion asesina que sentimos tras la puerta\nparece proceder de esa estatua.\\p",2:"De repente, la estatua se convierte en un monstruo!\nAl mismo tiempo lanza una presion asesina\nterrible, como nunca antes habiamos sentido!\\p",}
+B22_4_1={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Quien quiera avanzar por un camino sin senda\n   debe escuchar los consejos de muchos\n   y tener un corazon generoso.'\\p",}
+B22_5_1={1:"'El octavo hermano señala al este,\n   el noveno hermano señala al norte.'\\p",}
+B22_6_1={1:"'No tengo palabras que decirte.'\\p ",}
+B22_7_1={1:"'El decimo hermano señala al norte.\n   El duodecimo hermano señala al este,\n   y el decimocuarto hermano señala al sur.'\\p",}
+B22_8_1={1:"'El decimo hermano señala al este,\n   y el duodecimo hermano señala al sur.'\\p",}
+B22_9_1={1:"'El primer hermano señala al este.'\\p ",}

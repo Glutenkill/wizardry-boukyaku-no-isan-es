@@ -1,0 +1,18 @@
+M={
+1:"●Roca rodante--------------------",
+2:"De pronto, un estruendo retumba\npor el laberinto.",
+3:"El grupo se pone en guardia.",
+4:"Desde el techo del fondo aparece una\nroca enorme que rueda hacia los aventureros\na toda velocidad.",
+11:"●Zona de magia sellada--------------------",
+12:"En la puerta, con pintura roja y\nde mala letra, alguien ha escrito:",
+13:"*Aviso* \"A partir de aqui,\nqueda prohibido usar cualquier magia\".",
+20:"●Nota------------------",
+21:" \"Fin de la zona de magia prohibida\".",
+22:" \"Pero a partir de aqui, el infierno\".",
+25:"●Indicaciones--------------------",
+26:" \"<-Salida      Fin del infierno->\"",
+30:"●Jefe intermedio--------------------",
+31:"Nada mas entrar en la sala,\nsientes una intensa sensacion de peligro.",
+32:"Queda claro que la amenaza\nprocede del monstruo que tienes delante.",
+33:"El monstruo se lanza al ataque!",
+}

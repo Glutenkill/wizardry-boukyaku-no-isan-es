@@ -1,0 +1,15 @@
+K8_2_2={1:"La fuerza misteriosa que sellaba la puerta\nha sido anulada.\\p",}
+K8_2_3={1:"Sara",2:"Ahora podemos atravesar esta puerta.\\p ",3:"Sara",4:"Skip me ha contado que en realidad esta puerta\nla cerro con un hechizo de palabras.\\p",}
+K8_3_1={1:"Mensaje para elegir en que direccion girar.\\p",}
+K8_4_1={1:"El sello de la puerta se ha roto.\\p ",}
+K8_4_2={1:"Esta puerta parece sellada\ncon una fuerte magia.\\p",}
+K8_4_3={1:"Sara",2:"Hay que llevar pronto a Skip de vuelta a la ciudad.\\p",}
+K8_5_1={1:"Hueco libre\\p ",}
+K8_6_1={1:"En la pared hay una placa de plata incrustada,\ngrabada con lo siguiente.\\p",2:"'Cuando los cuatro sabios\n   señalen la tierra profunda,\n   se abrira el camino.'\\p",}
+K9_1_1={1:"Hueco libre\\p ",}
+K9_2_1={1:"En la puerta hay una placa metalica incrustada\ncon el siguiente mensaje.\\p",2:"'Mantener el estado abre un nuevo camino.\n   Pero moverlo tambien abre un nuevo camino.'\\p",}
+K9_3_1={1:"Sara",2:"Oh no! Hay que buscar pronto la salida de esta sala!\\p",}
+K9_3_2={1:"Sara",2:"Espera, esa puerta no sera\nde las que se corren, verdad?\\p",}
+K9_3_3={1:"Sara",2:"Efectivamente, es una puerta corredera!\\p ",3:"Sara",4:"Probemos a deslizarla\nhacia la izquierda y la derecha!\\p",}
+K9_4_1={1:"Sara",2:"Menos mal... Si nos hubiesemos quedado\nencerrados en esa sala, hubiera sido terrible...\\p",}
+K10_1_1={1:"Desde algun lugar de la mazmorra resuena una voz grave.\\p",2:"'Es digno de elogio que hayais llegado hasta aqui.\n   Pero lo mejor para vosotros es dar media vuelta.'\\p",3:"'Si de todos modos quereis venir,\n   os esperare en la sala del fondo.'\\p",4:"Sara",5:"Vamos.\\p ",}

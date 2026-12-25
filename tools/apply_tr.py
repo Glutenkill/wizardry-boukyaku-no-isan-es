@@ -38,7 +38,10 @@ def translate_file(name, table):
             else:
                 parts=rest.split('\t',1)
                 comment='\t'+parts[1] if len(parts)>1 else ''
-            out.append(f'{rid}\t{render(table[rid])}{comment}')
+            if table[rid].startswith('!RAW'):
+                out.append(table[rid][4:].replace('\n','\r\n') if False else table[rid][4:])
+            else:
+                out.append(f'{rid}\t{render(table[rid])}{comment}')
         else: out.append(r)
     return '\r\n'.join(out)+'\r\n'
 def patch(name, table):

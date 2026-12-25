@@ -1,0 +1,14 @@
+B1_7_1={1:"La oscuridad lo envuelve todo.\\p ",2:"Sara",3:"Esto es peligroso, de verdad. Demasiada oscuridad...\\p ",}
+B1_8_1={1:"La oscuridad lo envuelve todo.\\p ",2:"Sara",3:"Esto es peligroso, de verdad. Demasiada oscuridad...\\p ",}
+B1_9_1={1:"Sara",2:"Esta puerta parece tener una cerradura...\nPero no se puede abrir.\\p",}
+B1_9_2={1:"Sara",2:"Esta cerradura tiene forma de sol...\nO mas bien, parece la cara de un tio enfadado.\\p",3:"Sara",4:"En cualquier caso, si esta cerrada\nseguro que tras ella hay algo especial escondido.\\p",5:"Sara",6:"Por ahora no se como abrirla,\npero si encontramos alguna pista volvamos.\\p",}
+B1_10_1={1:"Sara",2:"Esta pared me parece sospechosa.\nO solo soy yo quien lo piensa?\\p",}
+B1_11_1={1:"Sara",2:"Uf! Que susto! De verdad se puede pasar!\\p",}
+B1_11_2={1:"Sara",2:"En sitios como este suele haber\npuertas secretas. Lo sospechaba desde el principio.\\p",3:"Sara",4:"Ves? Menos mal que yo estaba aqui!\\p",}
+B1_12_1={1:"Sara",2:"Ay, quema! Vaya llamas!\\p",}
+B1_12_2={1:"Sara",2:"Pero tampoco es para tanto.\\p",3:"Sara",4:"Las llamas aparecen a intervalos fijos,\nasi que pasemos cuando se apaguen.\\p",}
+B1_13_1={1:"Hueco libre\\p ",}
+B1_14_1={1:"Del fondo del pasillo sube un frio mas intenso\nque el del aire de la cueva, y se extiende por el suelo.\\p",2:"Al final de este pasillo parece esperarnos\nalgo desconocido.\\p",}
+B1_15_1={1:"Sara",2:"Este baston... me suena de algo.\nDonde lo habre visto?\\p",3:"Sara",4:"Ya me acuerdo! Lo vi a la entrada de la cueva\nde agua amarga!\\p",5:"Sara",6:"Una persona con un baston asi,\nla vez que escape de Coban y llegue a la entrada.\\p",7:"Sara",8:"Perdon... Coban es el monje que cuidaba de mi.\\p",9:"Sara",10:"Entonces vi a una persona con capucha\nentrar en la cueva.\\p",11:"Sara",12:"Emanaba un aura muy sospechosa,\npor eso la recuerdo bien.\\p",13:"Sara",14:"Puede que tenga algo que ver\ncon los monstruos que han aparecido, no creeis?\\p",}
+B1_15_2={1:"Sara",2:"Esto... que sera?\\p ",}
+B1_16_1={1:"Por alguna fuerza, es imposible acercarse a este lugar!\\p",}

@@ -1,0 +1,12 @@
+C22_10_1={1:"'El primer hermano señala al norte.'\\p ",}
+C22_11_1={1:"'El quinto hermano señala al norte,\n   y el sexto hermano señala al este.'\\p",}
+C22_12_1={1:"'El quinto y el vigesimoprimer hermano señalan al este,\n   y el sexto y el vigesimo hermano señalan al sur.'\\p",}
+C22_13_1={1:"'El quinto hermano señala al sur,\n   y el vigesimo hermano señala al oeste.'\\p",}
+C22_14_1={1:"'El vigesimoprimer hermano señala al sur.'\\p ",}
+C22_15_1={1:"'El duodecimo hermano señala al sur,\n   y el decimocuarto hermano señala al oeste.'\\p",}
+C22_16_1={1:"'El duodecimo hermano señala al este,\n   y el decimoquinto hermano señala al sur.'\\p",}
+C23_2_1={1:"Desde el otro lado de la puerta llega un frio tan intenso\nque parece congelar el aire del calabozo.\\p",2:"Si nos quedamos mucho tiempo aqui,\nse nos congelaran los pies y no podremos movernos.\\p",}
+C23_3_1={1:"Esta sala es oscura y el frio que la llena\nes agudo, distinto al hume dad del calabozo.\\p",2:"Solo hay una estatua de piedra en la sala.\nEl frio que sentimos tras la puerta procede claramente de esa estatua.\\p",3:"De repente, la estatua se convierte en un monstruo!\nUn frio tan intenso que no podemos mantener los ojos abiertos\nnos envuelve!\\p",}
+C23_4_1={1:"En la puerta hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Tras atravesar tres montañas y cruzar cuatro valles,\n   encontraras a un dios de otro mundo.'\\p",}
+C24_3_1={1:"Solo en esta zona se siente un calor agradable.\nSera el calor que sale de la puerta de al lado?\\p",}
+C24_4_1={1:"En este calabozo, solo esta sala tiene un calor extraño.\\p",2:"Solo hay una estatua de piedra en la sala.\nEl calor que sentimos tras la puerta procede claramente de esa estatua.\\p",3:"De repente, la estatua se convierte en un monstruo!\nAvanza hacia nosotros con un calor tan intenso\nque casi no podemos mirarlo!\\p",}

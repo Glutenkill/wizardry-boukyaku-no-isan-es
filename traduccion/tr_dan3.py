@@ -1,0 +1,15 @@
+C1_17_1={1:"???",2:"Sara-sama!\\p ",3:"Coban",4:"Por fin os encuentro!\nEsto no puede ser, venir a una cueva peligrosa\ncon gente como esta!\\p",5:"Coban",6:"Me van a regañar por culpa de Forest-sama.\nVamos, volvamos ya.\\p",7:"Sara",8:"No quiero!\nYo soy aventurera!\\p",9:"Coban",10:"No digais esas cosas tan egoistas.\\p",11:"Sara",12:"Yo soy parte de este grupo,\nasi que si el grupo vuelve a la ciudad,\nyo tambien volvere!\\p",13:"Sara",14:"Pero si no volvemos,\nyo seguire aqui hasta derrotar a los monstruos\ndel agua amarga!\\p",15:"Coban",16:"Sara-sama... que dificil es esto...\nBueno, aventurero, lleveos a Sara-sama de vuelta.\\p",17:"Coban",18:"Asi, Sara-sama, volvereis,\nverdad?\\p",19:"Sara",20:"Bueno... de acuerdo.\nSomos parte del mismo grupo.\\p",21:"Coban",22:"Confio en vosotros, aventurero.\\p",}
+C1_17_2={1:"Tras completar el evento 7-1, si se vuelve a esta zona\nsin regresar a la ciudad, se es expulsado de nuevo.\\p",}
+C1_18_1={1:"Coban",2:"Sara-sama! Aun estais aqui?\nVolved ya a la ciudad, por favor!\\p",}
+C1_19_1={1:"Sara",2:"Si guardamos aqui el registro,\npodremos estar preparados para cualquier cosa.\\p",}
+C1_19_2={1:"Sara",2:"No sabemos que enemigos hay en la mazmorra,\nasi que avancemos con cuidado.\\p",}
+C1_19_3={1:"Sara",2:"Oye, sabias que dentro de la mazmorra\npuedes guardar el registro de la aventura?\\p",}
+C1_20_1={1:"Sara",2:"Esta pared parece agrietada...\\p",3:"Sara",4:"Oye, creo que esta pared\npuede romperse!\\p",}
+C1_20_2={1:"Sara",2:"Y si le damos un golpecito\na la pared directamente?\\p",}
+C1_21_1={1:"Hueco libre\\p ",}
+C1_22_1={1:"Sara",2:"...Oye,\nun momento.\\p",}
+C1_22_2={1:"Sara",2:"...Oye,\nno deberiamos investigar esa pared de antes?\\p",}
+C1_23_1={1:"Sara",2:"Esta sala esta llena de agujeros!\\p",3:"Sara",4:"Que clase de entrenamiento hacen\nlos monjes guerreros...?\\p",5:"Sara",6:"Un agujero de este tamaño seguramente\nse puede saltar corriendo.\\p",7:"Sara",8:"Pero cuidado, quiza el suelo\nse derrumbe.\\p",}
+C1_23_2={1:"Sara",2:"Esta sala tambien esta llena de agujeros!\\p",3:"Sara",4:"Los monjes guerreros solo entrenan\ncavando agujeros...?\\p",}
+C1_24_1={1:"Hay una placa incrustada en la puerta,\ngrabada con lo siguiente.\\p",2:" \n          ~ Preceptos del monje aprendiz ~\\p",3:"'La fuerza y la tecnica no lo son todo.\n   Para conquistar la mazmorra tambien es necesaria la sabiduria.'\\p",}
+C1_24_2={1:"Sara",2:"'Preceptos del monje aprendiz'... Ya veo.\nQuiere decir que no basta con la fuerza bruta,\nhay que usar la cabeza tambien?\\p",3:"Sara",4:"Las mazmorras no solo tienen monstruos,\nsino tambien muchas trampas.\nTiene sentido lo que dice.\\p",}

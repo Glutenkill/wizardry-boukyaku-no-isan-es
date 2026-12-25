@@ -1,0 +1,12 @@
+A1_1_1={1:"Un aire frio y helado nos envuelve.\nLa diferencia de temperatura con el exterior es grande.\\p",2:"La humedad es alta, y el aire parece pegarse al cuerpo.\\p",3:"Tal como se decia, la cueva donde entrenaban los monjes\nes bastante luminosa.\\p",4:"Las paredes son de piedra caliza,\nasi que mas que rugosas, son lisas...\\p",6:"Sara",7:"Espera un momento.\\p ",8:"Sara",9:"Para no entrar en pánico si pasa algo,\ndeberiamos decidir quien va delante y quien detras...\\p",}
+A1_1_2={1:"Sara",2:"Hmm, no se si estara bien.\nPero al principio tengo algo de miedo,\nasi que avancemos con cuidado.\\p",3:"Sara",4:"Por cierto, sabeis que dentro de las mazmorras\npodeis guardar el registro de la aventura?\\p",}
+A1_2_1={1:"Sara",2:"Hay algo raro en el ambiente...\nParece que en cualquier momento va a salir un monstruo.\nSiento un escalofrio en la espalda...\\p",3:"Sara",4:"Ahi vienen!\\p ",}
+A1_2_2={1:"Sara",2:"Uf... me he asustado un poco.\\p",3:"Sara",4:"Pero no hay que confiarse.\nSeguro que hay monstruos que superan\na los monjes guerreros.\\p",}
+A1_3_1={1:"Sara",2:"Otra vez esa sensacion extraña...\nQue viene!\\p",}
+A1_3_2={1:"Sara",2:"Ha sido mas facil de lo que esperaba.\\p",3:"Sara",4:"Vaya! El monstruo que hemos derrotado\nha dejado caer un cofre.\\p",}
+A1_4_1={1:"Sara",2:"Es una antorcha. Con esto podremos\navanzar incluso en la oscuridad.\\p",3:"Sara",4:"Vamos rapido, antes de que otros grupos\nnos ganen la delantera.\\p",}
+A1_5_1={1:"La oscuridad lo envuelve todo.\\p ",}
+A1_5_2={1:"Sara",2:"Ay!\\p ",3:"Sara",4:"Perdon por gritar. Es que de repente\nse ha hecho oscuridad...\\p",5:"Sara",6:"Con tanta oscuridad, ni siquiera sabemos\nhacia donde estamos mirando...\\p",7:"Sara",8:"El hechizo de antorcha tampoco funciona,\nasi que creo que deberiamos volver.\nAvanzar asi parece peligroso.\\p",}
+A1_6_1={1:"Los aventureros, sin mas remedio,\nvuelven por el mismo pasillo por el que llegaron.\\p",}
+A1_6_2={1:"Sara",2:"No puedo creer que haya un lugar\nque ni el hechizo de antorcha pueda iluminar...\\p",}
+A1_6_3={1:"Sara",2:"Hay muchos lugares peligrosos\nen la cueva... tenemos que tener cuidado.\\p",3:"Sara",4:"Para seguir avanzando, tenemos que encontrar\nla forma de salir de esta oscuridad.\\p",}

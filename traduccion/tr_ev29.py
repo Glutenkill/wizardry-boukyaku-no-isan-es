@@ -1,0 +1,43 @@
+FF1={1:"Como siempre, en la capilla del templo hay mucha gente\nesperando curacion o resurreccion, y los monjes\nse mueven de un lado a otro.\\p",}
+FF2={
+1:"Desde la capilla se ve la luz que entra\npor las vidrieras.\\p",
+2:"Quiza porque el arzobispo Borel ha vuelto,\nparece que cada vez hay menos gente\nesperando curacion o resurreccion.\\p",
+4:"Luca",5:"Como el arzobispo ha vuelto, poco a poco\nhay menos gente esperando tratamiento.\\p",
+6:"Luca",7:"Los monjes tambien estan ocupados con la vigilancia\ny la caza de monstruos antes del carnaval.\\p",
+8:"Luca",9:"El aviso de caza del mago se publicara en\nla taberna Ishtar, asi que esperad un poco mas.\\p",
+}
+GG1={
+1:"Luca",2:"Bienvenida al templo Quopati.\\p ",
+3:"Luca",4:"Oh, Sara-sama,\nhas vuelto ya?\\p",
+5:"Sara",6:"Donde esta papa?!\\p ",
+8:"Lord Forest",9:"Oh! Sara! Hoy tambien has vuelto sana y salva!\\p",
+10:"Sara",11:"Lo de sano y salvo no importa!\nEsto que es?!\\p",
+13:"Sara entrego a Forest la 'carta del mago'.\\p",
+14:"Se ve claramente como el rostro de Forest\nse pone palido de repente.\\p",
+16:"Lord Forest",17:"No lo se! Yo no se nada!\nQuiza sea una amenaza contra mi\npor el aviso de caza del mago...\\p",
+18:"Lord Forest",19:"Lo siento, pero me retiro a mi habitacion.\nSacerdote Luca, entregad a los aventureros\nsu recompensa, por favor.\\p",
+20:"Lord Forest",21:"Y tu, Sara, deja ya las aventuras\ny vuelve a casa!\\p",
+24:"Sara",25:"Papa actua raro! Seguro que esconde algo!\\p",
+26:"Luca",27:"Lord Forest se esfuerza mucho\npor esta ciudad. No deberiais\nreprocharle tanto...\\p",
+28:"Sara",29:"...\\p ",
+30:"Luca",31:"Por de pronto, ahora esta claro\nque el mago existe. Gracias.\\p",
+32:"Luca",33:"Esta es la recompensa de esta mision.\nAceptadla, por favor.\\p",
+}
+HH1={
+1:"Luca",2:"A partir de ahora, durante un tiempo,\nla Cueva del agua amarga sera investigada\npor los monjes.\\p",
+3:"Luca",4:"Al fin y al cabo, la Cueva del agua amarga\ndebia ser un lugar de entrenamiento para los monjes.\nNo pasa nada.\\p",
+5:"Luca",6:"La investigacion la hara el escuadron Tokai\ndel templo Quopati.\\p",
+7:"Sara",8:"Topo?\\p ",
+9:"Sara",10:"...Ah,\npor eso les gusta cavar agujeros.\\p",
+11:"Luca",12:"...Pasa algo?\\p ",
+13:"Sara",14:"Ah... no, perdon.\nEs solo una tonteria mia.\\p",
+15:"Luca",16:"...\\p ",
+17:"Luca",18:"En el templo hay tres escuadrones de monjes,\ny Coban, que cuidaba de Sara-sama,\nes uno de los del escuadron Tokai.\\p",
+19:"Luca",20:"Durante un tiempo no se podra entrar\na la Cueva del agua amarga, lo siento.\\p",
+21:"Luca",22:"Falta poco para el divertido carnaval.\nHasta entonces, disfrutad del ambiente de Habarefu.\\p",
+23:"Sara",24:"Carnaval? Ah, pues yo he venido\na Habarefu muchas veces,\npero nunca he estado en el carnaval.\\p",
+25:"Luca",26:"Es la fiesta que se celebra cada ano\nen Habarefu para celebrar la cosecha.\\p",
+27:"Luca",28:"Seguro que lo pasareis bien.\\p ",
+31:"Sara",32:"...\\p ",
+34:"Sara",35:"Me han dado largas con el tema del carnaval.\nNo me convence del todo...\\p",
+}

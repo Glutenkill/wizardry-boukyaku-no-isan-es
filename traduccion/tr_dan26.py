@@ -1,0 +1,10 @@
+D24_1_1={2:"De algun lugar se oye un ruido de burbujas\nque suben en el agua.\\p",}
+D24_5_1={1:"En la puerta hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Tras atravesar la pradera,\n   se extiende una tierra estéril.'\\p",}
+D24_6_1={1:"En la puerta hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Aunque te cubra el polvo del desierto,\n   no te detengas. Adelante, siempre adelante...'\\p",}
+D24_7_1={1:"En la puerta hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Las llamas ardientes solo son ilusiones\n   que bloquean el camino. Dar un rodeo\n   no siempre es la mejor eleccion.'\\p",}
+D24_8_1={1:"En la puerta hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Mas alla de la oscuridad del fondo del mar,\n   aguarda una oscuridad todavia mayor.'\\p",}
+D25_1_1={1:"De repente, una voz resuena directamente en la cabeza.\\p ",2:"'Alzad la joya de color opuesto a la tierra donde nace el sol.'\\p ",}
+D25_3_1={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"La 'Joya Cristalina' comenzo a brillar.\\p ",4:"El aventurero alzo la 'Joya Cristalina'\nhacia la pared.\\p",10:"De algun lugar se oye un sonido grave,\ncomo un zumbido sordo.\\p",}
+D25_3_2={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"Pero no sucedio nada.\\p ",}
+D25_5_1={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"La 'Joya Escarlata' comenzo a brillar.\\p ",4:"El aventurero alzo la 'Joya Escarlata'\nhacia la pared.\\p",10:"De algun lugar se oye un sonido grave,\ncomo un zumbido sordo.\\p",}
+D25_5_2={1:"En la pared hay una placa incrustada,\ngrabada con lo siguiente.\\p",2:"'Alzad la joya.'\\p ",3:"Pero no sucedio nada.\\p ",}

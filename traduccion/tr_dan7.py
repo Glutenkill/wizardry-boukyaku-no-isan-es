@@ -1,0 +1,13 @@
+G5_4_1={1:"Sara",2:"Que pasa?! Donde estamos?!\\p ",3:"Sara",4:"Perdon, me he alterado...\\p",5:"Sara",6:"Pero gracias a mi, ahora sabemos\nque hay trampas como esta. Tengamos cuidado de ahora en adelante!\\p",}
+G5_7_1={1:"Sara",2:"Que es esto? El aire que hay detras de esta puerta\nes muy pesado... Tened cuidado.\\p",3:"Sara",4:"Quiza deberiamos prepararnos bien\nantes de abrirla.\\p",}
+G5_8_1={1:"Sara",2:"Que presencia tan intensa...\nSeguro que es a lo que se referian los monjes guerreros.\\p",3:"Sara",4:"Cuidado! Viene!\\p",}
+G5_8_2={1:"Sara",2:"Ahi viene! Esta vez con mas cuidado!\\p",}
+G5_9_1={1:"Sara",2:"Uf... Creo que hemos derrotado\na muchos monstruos.\\p",3:"Aban",4:"Gracias. Lo que nos costaba tanto\neran esos monstruos.\\p",5:"Aban",6:"Si informais al arzobispo Borel y a los monjes,\nse alegraran mucho.\\p",7:"Aban",8:"Volved al templo Quopati y contad lo sucedido.\nSeguro que Lord Forest tambien os dara una recompensa.\\p",9:"Aban",10:"Y por supuesto, Sara-sama,\nestamos esperando vuestra vuelta con ganas.\\p",11:"Sara",12:"Bueno, a mi lo de papa me da igual,\npero la recompensa de la mision hay que cobrarla!\\p",15:"Sara",16:"...Pero espera un momento.\\p ",}
+G5_10_1={1:"Sara",2:"Oye... esto no sera...?\\p ",}
+G5_11_1={1:"Hueco libre\\p ",}
+G5_12_1={1:"Aban",2:"Nosotros, los monjes guerreros,\nnos encargaremos de la investigacion de aqui en adelante.\\p",3:"Aban",4:"Sara-sama, volved pronto a la ciudad\npara informar de lo ocurrido.\\p",}
+G5_12_2={1:"Aban",2:"Ya habeis vuelto al templo Quopati?\\p",3:"Aban",4:"Nosotros nos encargaremos\nde la investigacion de aqui en adelante.\\p",}
+G5_13_1={1:"Sara",2:"Como pensaba... Esta cueva tiene un laberinto\nmucho mas profundo de lo que parecia.\\p",3:"Sara",4:"Entonces, el monstruo de antes estaba\nprotegiendo esta sala para que no avanzaramos mas?\\p",5:"Aban",6:"Sara-sama, volved pronto a la ciudad.\nLa investigacion de aqui en adelante la haremos nosotros.\\p",7:"Sara",8:"...\\p ",}
+G6_1_1={1:"Desde algun lugar de la mazmorra resuena una voz grave.\\p",2:"'Deteneos. Quien os ha dado permiso\n   para entrar en esta tierra?'\\p",3:"'Quien pisa esta tierra sin que yo lo note\n   sufrira una desgracia.'\\p",4:"Sara",5:"De donde sale esa voz?!\nSuena como si me hablara directamente a la cabeza...\\p",6:"Sara",7:"Pero no nos vamos a dejar intimidar\npor una amenaza asi.\\p",}
+G6_2_1={1:"Sara",2:"Cuidado! Hay una trampa de foso!\\p",}
+G6_3_1={1:"Desde algun lugar de la mazmorra vuelve a resonar la voz.\\p",2:"'Ya os lo advertia, pero aun asi\n   seguis avanzando, molestos intrusos...'\\p",3:"'Si tanto deseais la desgracia,\n   yo mismo os castigare.'\\p",4:"???",5:"Ahora, cual de vosotros sera\nel conejillo de indias de mis marionetas?\\p",}
