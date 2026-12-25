@@ -1,0 +1,616 @@
+1|Carta
+2|Baston Gru
+3|Aceite
+4|Carta Mago
+5|Alma
+6|Idolo Guer
+7|Diosa Drag
+8|Mascara
+9|Lagrima
+10|Orbe Azul
+11|Orbe Aire
+12|Orbe Negro
+13|Orbe Rojo
+14|Amuleto
+15|Momia Mano
+16|Ll. Coral
+17|Ll. Marea
+18|Ll. Risa
+19|Ll. Furia
+21|Antorcha
+31|Pocion
+32|Pocion +
+34|Especial
+35|Antidoto
+36|Estimulan
+37|Caramelo
+38|Despertar
+39|Calmante
+40|Anti-Oro
+41|Colirio
+42|Anti-Encan
+43|Antienferm
+44|Antipetri
+45|AntiMuerte
+46|Panacea
+47|Mago I
+48|Mago II
+49|Clerigo I
+50|Clerigo II
+51|Alquim. I
+52|Alquim. II
+53|Tecnica I
+54|Tecnica II
+55|Pergamino
+56|Elixir
+57|Cinta Sok
+67|Matraz R
+68|Matraz A
+69|Matraz V
+70|Matraz Am
+71|Matraz P
+72|Probeta R
+73|Probeta A
+74|Probeta V
+75|Probeta Am
+76|Probeta P
+81|Daga Diam
+82|Daga Lad.
+83|Estoque
+84|Filo Hielo
+85|Daga Exter
+86|Daga Ideas
+87|Daga Asesi
+88|Matalmas
+89|Comehombre
+90|Daga Ruina
+91|Mainguch
+92|Daga Sang
+93|Daga Rapid
+94|Daga Mudez
+95|Aguja Ven
+96|Daga Filo
+97|Daga Ocaso
+98|Espadin
+99|Daga
+103|Espada Dia
+104|Excalibur
+105|Espada Luz
+106|Espada Hon
+107|Crepusculo
+108|Espada Mel
+109|Espada Nor
+110|Cimitarra
+111|Espada Oxi
+112|Espada Par
+113|Cazabestia
+114|Espada Ray
+115|Espada Hie
+116|Espada Fue
+117|Cortante
+118|Shimitar
+119|Espada Rom
+120|Espada Anc
+121|Espada Lar
+125|Hoja Dia
+126|Odin
+127|Agonia
+128|Mataddrag
+129|Hoja Sur
+130|Llama Tan
+131|Maldita
+132|Zweihander
+133|Gran Golpe
+134|Juicio
+135|Claymore
+136|Bastarda
+137|Pesada
+138|Espadon
+142|Katana Dia
+143|Muramasa
+144|Katana Vel
+145|Katana Esp
+146|Bizen
+147|Dojigiri
+148|Kamaitachi
+149|Katana Ele
+150|Katana Vie
+151|Katana Mal
+152|Chidori
+153|Bushido
+154|Ninjato
+155|Tachi
+156|Katana Rot
+157|Katana
+158|Takemitsu
+162|Hacha Dia
+163|Hacha Ext
+164|Hacha Lla
+165|Hacha Muer
+166|Hacha Hie
+167|Hacha Pena
+168|Hacha Oro
+169|Hacha Sang
+170|Gran Hacha
+171|Hacha Luz
+172|Hacha Plat
+173|Hacha Pes
+174|Hachuela
+175|Hacha Rota
+176|Hacha
+180|Lanza Dia
+181|Gungnir
+182|Lanza Pena
+183|Lanza Men
+184|Raven
+185|Halberd F
+186|Lanza Pir
+187|Lanza Tor
+188|Partisana
+189|Alabarda
+190|Lanza Sant
+191|Jabalina
+192|Lanza
+193|Lanza Torc
+194|Lanza Mad
+195|Bambulanza
+199|Nyoibo
+200|Shakujo
+201|Baston
+205|Vara Dia
+206|Caduceo
+207|Meteoro
+208|Vara Ruina
+209|Vara Golpe
+210|Vara Silen
+211|Vara Sana
+212|Vara Pena
+213|Vara Oscu
+214|Vara Luz
+215|Vara Rayo
+216|Vara Hielo
+217|Vara Fuego
+218|Vara Torc
+219|Vara Dura
+220|Vara
+224|Maza Dia
+225|Maza Rayo
+226|Lucero
+227|Maza Sant
+228|Maza Mald
+229|Maza Vacio
+230|Maza Fuer
+231|Maza Rend
+232|Maza Prote
+233|Maza Crist
+234|Maza Serp
+235|Maza Ruina
+236|Maza Desg
+237|Maza
+238|Maza Bron
+242|Arco Dia
+243|Hachiman
+244|Arco Maldi
+245|Crescent
+246|Silvan
+247|Arco Caza
+248|Arco Torc
+249|Arco Certe
+250|Arco Mago
+251|Ballesta
+252|Arco Largo
+253|Arco Dobl
+254|Ballesta
+255|Arco Corto
+259|Shuriken
+260|Bumeran
+261|Honda
+265|Mail Dia
+266|Tunica Dia
+267|Shozoku
+268|Coraza Fu
+269|Coraza Sa
+270|Coraza Lad
+271|Tunica Luz
+272|Tunica San
+273|Coraza Mit
+274|Coraza Sup
+275|Tunica Sab
+276|Coraza Abo
+277|Cota Plata
+278|Coraza Mal
+279|Nightmail
+280|Coraza Pla
+281|Ropa Ninja
+282|Cuero Lad
+283|Tunica Arc
+284|Cota Mald
+285|Placa Maes
+286|Cuero Ruin
+287|Coraza Sam
+288|Tunica Suc
+289|Cuero Eco
+290|Coraza Her
+291|Cota Hielo
+292|Cota Mort
+293|Tunica Bla
+294|Cuero Lujo
+295|Cota Oxid
+296|Platemail
+297|Tunica Neg
+298|Tunica Bri
+299|Tunica Des
+300|Tunica Esq
+301|Cuero Fuer
+302|Cota Brill
+303|Cuero Podr
+304|Peto
+305|Cuero Dura
+306|Tunica Sac
+307|Peto Roto
+308|Ringmail
+309|Cota
+310|Cuero
+311|Tunica
+315|Escudo Dia
+316|Escudo Luz
+317|Escudo Sol
+318|Escudo Gua
+319|Dragonkite
+320|Escudo Hue
+321|Bucl. Luna
+322|Escudo Sop
+323|Escudo Dob
+324|Escudo Mag
+325|Escudo Fer
+326|Escudo Red
+327|Buckler
+333|Yelmo Dia
+334|Yelmo Hero
+335|Yelmo Estr
+336|Circlet
+337|Yelmo Rey
+338|Capucha
+339|Yelmo Tra
+340|Yelmo Osc
+341|Yelmo Sam
+342|Sombrero
+343|Pajaro
+344|Yelmo Nin
+345|Gorro
+346|Gorro Sac
+347|Gorro Ing
+348|Gorro Plu
+349|Yelmo Fer
+350|Yelmo Vie
+351|Yelmo Bro
+352|Boina
+357|Guante Dia
+358|Mantis
+359|Guante Had
+360|Guante Oro
+361|Guante Ebo
+362|Guante Bri
+363|Guante Vie
+364|Guante Pla
+365|Guante Sil
+366|Guante Hab
+367|Guante Tor
+368|Guante Mag
+369|Gauntlet
+370|Guante Sig
+371|Guante San
+372|Guante Fer
+373|Guante Dan
+374|Guante Luj
+375|Guante Bro
+376|Guante
+381|Botas Dia
+382|Botas Barr
+383|Grebas Tie
+384|Botas Pelo
+385|Grebas Ele
+386|Botas Goma
+387|Botas Ign
+388|Grebas Oro
+389|Botas Roto
+390|Botas Fuer
+391|Zapatos
+392|Zap. Vel
+393|Zapatilla
+394|Grebas Fue
+395|Feather
+396|Grebas
+397|Zapa Pobr
+398|Zapatos Cu
+399|Calzado
+405|Anillo Dia
+406|Anillo Fue
+407|Anillo Sab
+408|Anillo San
+409|Anillo Gue
+410|Anillo Vie
+411|Anillo Fel
+412|Anillo Inf
+413|Collar Bri
+414|Anillo Deb
+415|Anillo Des
+416|Collar Val
+417|Anillo Cal
+418|Set Siete
+419|Anillo Pre
+420|Anillo Ret
+421|Collar Opr
+422|Anillo Rap
+423|Collar Sel
+424|Anillo Pro
+425|Anillo Mag
+426|Collar Ago
+427|Talisman
+428|Gafas Oro
+429|Anillo Mue
+430|Anillo Via
+431|Anillo Cur
+432|Anillo Pod
+433|Anillo Ing
+434|Anillo Fe
+435|Anillo Vig
+436|Anillo Agi
+437|Anillo Sue
+438|Heal Ring
+439|Heal Ring
+440|Heal Ring
+441|Heal Ring
+442|Heal Ring
+443|Heal Ring
+444|Heal Ring
+445|Bola Fuego
+446|Sueno
+447|Auto Armad
+448|Absorbe
+449|Toque Frio
+450|Muro Fuego
+451|Lentitud
+452|Identific.
+453|Trueno
+454|Muro Somb
+455|Ventisca
+456|Aturdir
+457|Flech.Somb
+458|Muro Llama
+459|Muro Hielo
+460|Pesado
+461|Llamarada
+462|Muro Vent
+463|Auto Guard
+464|Retorno
+465|Congelar
+466|Muro Volca
+467|Tormenta
+468|Asfixia
+469|Rayo Brill
+470|Muro Osc
+471|Teletrans
+472|Muro Aturd
+473|Golpe Somb
+474|Chispa
+475|Rafaga Nal
+476|Deseo
+480|Curar
+481|Luz
+482|Cura Sueno
+483|Escudo Arm
+484|Flecha Sag
+485|Silencio
+486|Buscar
+487|Cura Ven
+488|Curacion
+489|Luz Plena
+490|Cura Paral
+491|Muro Sagr
+492|Curar Todo
+493|Explo Sagr
+494|Escudo Sup
+495|Robar Vida
+496|Curar Pot
+497|Cura Pie.
+498|Revivir
+499|Muerte
+500|Curacion+
+501|Golpe Sag
+502|Escape
+503|Quit.Maldi
+504|Cura Total
+505|Heridas
+506|Robar Alma
+507|Antimagia
+508|Bendicion
+509|Cura Plena
+510|Resurrec
+511|Luz Estel
+515|Veneno
+516|Recuperar
+517|Parpadeo
+518|Rompe CA
+519|Bomba Fue
+520|Prisa
+521|Lentit.Ar
+522|Sigilo
+523|Veneno Mor
+524|Refrescar
+525|Recup. +1
+526|Furia
+527|Bomba Mult
+528|Placa Arm
+529|Pantalla
+530|Rompe Esc
+531|Regenerar
+532|Parpadeo+
+533|Rompe CA+
+534|Inspeccion
+535|Toxico
+536|Refresc.+
+537|Recup. +2
+538|Afilar
+539|Bomba Purp
+540|Restaurar
+541|Placa +1
+542|Furia+
+543|Granada
+544|Aire Mort
+545|Recup. +3
+546|Inspec.+1
+550|Mataund I
+551|Kirijutsu
+552|Golpe I
+553|Hielo+ I
+554|Maestro I
+555|Encant.Hie
+556|Encant.Fue
+557|Luz+ I
+558|Mataham I
+559|Fuego+ I
+560|Farmacia I
+561|Cazat. I
+562|Recolec I
+563|Contra I
+564|Iniciat. I
+565|Cazaoro
+566|Curac+ I
+567|AntiSil. I
+568|Postura I
+569|Ocultarse
+570|Identif. I
+571|Embest. I
+572|Disipar I
+573|Punteria I
+574|Ataq.Rap I
+575|MagiaLib I
+576|Reduc. I
+577|Tajo I
+578|Rampage I
+579|Guardia I
+580|Robar I
+581|PV Max I
+582|Luz Eterna
+583|Saber Mons
+584|Rayo+ I
+585|Vendaje I
+586|Perforar I
+587|Golpe II
+588|Maestro II
+589|Encant.Ray
+590|Muro I
+591|Mataanim I
+592|Golpe Ve I
+593|Plano I
+594|Oscur+ I
+595|Cazat. II
+596|Resist. I
+597|Res Sue I
+598|Res Ven I
+599|Esquiva I
+600|Contraataq
+601|Piedra I
+602|Neutral. I
+603|AntiSil II
+604|Tajo Seg I
+605|Barrido I
+606|Paso Sig
+607|Corte Rec
+608|Embate I
+609|Identif II
+610|Doble I
+611|Investigar
+612|AtqRap II
+613|Embosc. I
+614|Debil. I
+615|Atrac. I
+616|Robar II
+617|Rafaga I
+618|PV Max II
+619|Vendaje II
+620|Perforar2
+621|Hielo+ II
+622|Encant.Luz
+623|Encant.Osc
+624|Matadem I
+625|Matadrag I
+626|Prot.Cuel
+627|Ataq.Para
+628|Mataham II
+629|Fuego+ II
+630|Res Al I
+631|Hurto
+632|Farmacia2
+633|Aplast. I
+634|Resist. II
+635|Res Sue II
+636|Res Ven II
+637|Recolec II
+638|Alerta I
+639|Contra II
+640|Inic+ II
+641|Neutral II
+642|Curac+ II
+643|Postura II
+644|Lanz.Rap I
+645|Identif3
+646|Embest. II
+647|Doble II
+648|Retirada
+649|Tajo Pod
+650|Punteria2
+651|Embosc. II
+652|Ataq Osc I
+653|Debil. II
+654|Tajo II
+655|Rampage II
+656|Atrac. II
+657|Guardia II
+658|Mataund II
+659|Esquiva II
+660|Rayo+ II
+661|Maestro
+662|Matadem II
+663|Matadrag2
+664|Mataanim2
+665|Espadach
+666|Res Al II
+667|Golpe Ve2
+668|Aplast. II
+669|Cazat. III
+670|Recolec3
+671|Alerta II
+672|Devocion
+673|Tajo Seg2
+674|Barrido II
+675|Embate II
+676|Identif IV
+677|Disipar II
+678|Embosc.3
+679|MagiaLib2
+680|Reduc. II
+681|Ataq Osc2
+682|Rafaga II
+683|Muro II
+684|Kirijut II
+685|Saber Rang
+686|Carga Hab
+687|Luz+ II
+688|Ultima Ora
+689|Plano II
+690|Oscur+ II
+691|Piedra II
+692|Precurs II
+693|Guarda Tie
+694|Ojo Halcon
+695|Firme
+696|Sermon
+697|Golpe Mort
+698|Destello
+699|Triple
+700|Golpe Pod
+701|Lanz.Rap2
+702|Clon
+707|Espada Hou

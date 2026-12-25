@@ -1,0 +1,15 @@
+T={
+1:"Auch!",2:"No puedes moverte por la descarga!",3:"Las llamas te han abrasado.",
+4:"Ha salido gas venenoso!",5:"Una gran guadana te ha desgarrado.",6:"Ha salido gas petrificante!",
+7:"Oh no!",8:"Te ha atravesado una pua!",9:"Una extrana luz te envuelve.",
+10:"Un escalofrio te recorre la espalda!?",11:"Una roca enorme te ha aplastado.",
+12:"Una bola de fuego ha estallado!",13:"La pared se ha derrumbado y ya puedes pasar.",
+14:"≪対象者Ｘ≫ ha muerto.",15:"Por el veneno fulminante,\n≪対象者Ｘ≫ ha muerto.",
+16:"≪対象者Ｘ≫ ha sido envenenado.",17:"≪対象者Ｘ≫ ha sido petrificado.",
+18:"≪対象者Ｘ≫ se ha recuperado de la paralisis.",19:"El efecto de sigilo se ha agotado.",
+20:"El efecto de la bolsa de olor se ha agotado.",21:"La luz magica se ha apagado.",
+22:"Has obtenido ≪入手アイテム名Ｘ≫.",23:"Has obtenido ≪入手金額≫ GP.",
+24:"No se abre ni empujando ni tirando!",25:"*Estas dentro de una piedra*",
+26:"El grupo ha sido aniquilado.",27:"Algo atasca la puerta y no se abre!",
+28:"Se oye un ruido de algo moviendose.",
+}
