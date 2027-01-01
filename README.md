@@ -11,8 +11,10 @@ Traducido por Glutenkill.
 
 ## Capturas
 
-![Titulo](docs/img/titulo.png)
-![Opciones](docs/img/opciones.png)
+![Titulo](docs/img/1_titulo.png)
+![Intro](docs/img/2_intro.png)
+![Dialogo](docs/img/3_dialogo.png)
+![Menu](docs/img/4_menu.png)
 
 ## Estado
 Traduccion completa: mensajes, objetos, hechizos, habilidades, combos, clases y razas, tablas de nombres (monstruos y objetos sin identificar), cadenas del ejecutable y graficos (menus, rotulos, tutoriales, creacion de personaje, banners). Los nombres de los personajes se mantienen en japones. Ultima prueba: v53.
