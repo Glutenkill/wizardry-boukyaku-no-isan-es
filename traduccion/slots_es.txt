@@ -1,0 +1,324 @@
+d371c|Pero no hizo efecto.
+d379c|@action usa/@item.
+d381c|Recuperas 1 uso de/hechizos de Mago.
+d389c|Recuperas todos los/usos de hechizos/de Mago.
+d391c|Recuperas 1 uso de/hechizos de Clerigo.
+d399c|Recuperas todos los/usos de hechizos/de Clerigo.
+d3a1c|Recuperas 1 uso de/hechizos de/Alquimista.
+d3a9c|Recuperas todos los/usos de hechizos/de Alquimista.
+d3b1c|Recuperas 1 uso de/habilidades.
+d3b9c|Recuperas todos los/usos de habilidades.
+d3c1c|Los aventureros/se miran y se/dan animos.
+d479c|@action/se lanza a cortar/a @target.
+d481c|@action/apunala con furia/a @target.
+d489c|@action/salta sobre/@target.
+d491c|@action/embiste a/@target.
+d499c|@action/roe a/@target.
+d4a1c|@action/rasguna a/@target.
+d4a9c|@action/muerde a/@target.
+d4b1c|@action halla/el punto debil de/@target y ataca.
+d4b9c|@action ve el punto/vital de @target/y lo ataca.
+d4c1c|@action hurga en la/vieja herida de/@target. Que grito!
+d4c9c|@action halla la/debilidad de @target/y ataca sin piedad.
+d4d1c|@action ve el punto/vital de @target!/Ataque endiablado!
+d4d9c|@action abre la vieja/herida de @target./Su grito resuena.
+d599c|Pero fallo.
+d5a9c|No hace efecto/en @target.
+d5b1c|@target/anula @magic.
+d5b9c|@target/resiste @magic.
+d5c1c|@target/resiste @skill.
+d5c9c|Ay! @target/queda reducido/a cenizas.
+d5d1c|Oh, Dios!/@target se desvanece.
+d5d9c|Pero @skill/ha fallado.
+d5e1c|Pero lo han visto.
+d5e9c|@action intenta/robar ＧＰ a/@target y falla.
+d5f1c|Pero @skill no/causo victimas.
+d5f9c|@target/anula @item.
+d601c|@target/resiste @item.
+d6c1c|@hit impactos:/@damage de dano.
+d6c9c|@hit impactos:/@damage de dano/critico!
+d6d1c|@target recibe/@damage de dano.
+d6d9c|Por el impacto,/@damage de dano.
+d6e1c|Ataque flexible:/@hit impactos y/@damage de dano.
+d6e9c|Ataque elegante:/@hit impactos y/@damage de dano.
+d6f1c|Ataque veloz:/@damage de dano.
+d6f9c|Ataque certero:/@damage de dano.
+d701c|Ataque potente:/@hit impactos y/@damage de dano.
+d709c|Ataque enorme:/@hit impactos y/@damage de dano.
+d711c|Ataque de precision:/@damage de dano.
+d719c|Con poder oscuro,/drena a @target/@damage de PV.
+d721c|La Muerte le quita/vida a @target./Apenas se sostiene.
+d729c|Contraataque:/@damage de dano.
+d731c|@target sufre/@damage de dano/por veneno.
+d739c|El espejo refleja:/@target recibe/@damage de dano.
+d741c|@target sufre/@damage de dano/por maldicion.
+d801c|@action/lanza un aliento/de fuego.
+d809c|@action/lanza un aliento/de hielo.
+d811c|@action/lanza un aliento/de rayos.
+d819c|@action/lanza un aliento/de luz.
+d821c|@action/lanza un aliento/oscuro.
+d829c|@action/lanza su aliento.
+d831c|@action/se abalanza sobre/@target.
+d839c|@action/intimida con una/presencia enorme.
+d841c|Todos los hechizos/del grupo se anulan!
+d849c|@action/suelta un rugido/lleno de animo.
+d851c|Y se siente en/plena forma.
+d859c|@action/llama a sus/companeros.
+d861c|@action/ruge.
+d869c|@target/aparece.
+d871c|@target/ha sido invocado.
+d879c|@action se inmola/sin pensar en nada.
+d881c|@action/lanza un aliento/venenoso.
+d941c|@action lanza/@magic.
+d949c|Hadas del fuego/bendicen a @action,/que canta @magic.
+d951c|Las hadas del fuego/bailan y @action/canta @magic a coro.
+d959c|Hadas del hielo/bendicen a @action,/que canta @magic.
+d961c|Las hadas del hielo/bailan y @action/canta @magic a coro.
+d969c|Hadas del rayo/bendicen a @action,/que canta @magic.
+d971c|Las hadas del rayo/bailan y @action/canta @magic a coro.
+d979c|Hadas de la luz/bendicen a @action,/que canta @magic.
+d981c|Las hadas de la luz/bailan y @action/canta @magic a coro.
+d989c|Hadas de la sombra/bendicen a @action,/que canta @magic.
+d991c|Hadas de la sombra/bailan y @action/canta @magic a coro.
+d999c|@action/lanza @magic/con ritmo ligero.
+d9a1c|@action lanza/@magic con un ritmo/ligero y perfecto.
+d9a9c|@action doma la/furia del hechizo/y lo controla.
+d9b1c|@action doma el/hechizo retorcido/y lo controla.
+d9b9c|@action doma el/hechizo arremolinado/y lo controla.
+d9c1c|@target/queda envuelto en/un muro de luz.
+d9c9c|El muro de luz de/@target se disipa.
+d9d1c|@target/devuelve el hechizo.
+d9d9c|@target/ya esta muerto.
+d9e1c|@target queda/envuelto en un aura/que reduce el dano.
+d9e9c|Pero no paso nada.
+d9f1c|Unas manos surgen/de la oscuridad y/roban @changeＧＰ.
+dab1c|@target recupera/@recover de PV.
+dab9c|@target recupera/todos sus PV.
+dac1c|@action recupera/@recover de PV.
+dac9c|@action recupera/todos sus PV.
+dad1c|@target/supera el silencio.
+dad9c|@target/se despierta.
+dae1c|El veneno de/@target desaparece.
+dae9c|La paralisis de/@target remite.
+daf1c|@target supera su/debilidad y vence/al miedo.
+daf9c|La maldicion que/convertia a @target/en moneda se rompe.
+db01c|@target/sale de la ceguera.
+db09c|@target/se libra del encanto/y recobra la razon.
+db11c|@target/se cura de la/enfermedad.
+db19c|@target/se libera de la/petrificacion.
+db21c|@target vuelve a/la vida.
+db29c|@target vuelve a/la vida con todos/sus PV.
+db31c|El cuerpo de @target/se ha reconstruido.
+db39c|@target/se deja ver.
+db41c|La furia de/@target se calma.
+db49c|La provocacion de/@target pierde efecto.
+db51c|@target/recobra la calma.
+db59c|Usos de habilidad/nivel @skill_lv:/recuperas 1.
+db61c|Hechizos @magic_type/nivel @change:/recuperas 1 uso.
+db69c|@target/recupera PV.
+dc29c|@target muere.
+dc31c|@target muere/retorciendose por/un veneno mortal.
+dc39c|@target es/desintegrado y queda/hecho pedazos.
+dc41c|@target es/purificado y/se desvanece.
+dc49c|@target muere/llevandose las manos/al cuello.
+dc51c|@target/asciende al cielo.
+dc59c|@target muere/decapitado.
+dc61c|Decapitas a/@target.
+dc69c|@target/queda en silencio.
+dc71c|@target/se duerme.
+dc79c|@target/queda envenenado.
+dc81c|@target/queda paralizado.
+dc89c|@target/se asusta.
+dc91c|El cuerpo de @target/se hace una moneda.
+dc99c|@target/queda a oscuras.
+dca1c|@target/queda hechizado.
+dca9c|@target/enferma.
+dcb1c|@target/se petrifica.
+dcb9c|Absorben el alma de/@target. Su nivel/baja @change.
+dcc1c|@target sufre un/veneno tan fuerte que/amenaza su vida.
+dcc9c|@target recibe un/impacto y queda/paralizado.
+dcd1c|@target/se envenena por/la herida.
+dcd9c|@target/se paraliza por/la herida.
+dce1c|@target recibe un/fuerte impacto y su/accion se cancela.
+dce9c|@target recibe un/impacto brutal y su/accion se cancela.
+dcf1c|@target contrae una/enfermedad. Apenas/se sostiene en pie.
+dcf9c|@action muere.
+ddb9c|El cuerpo de @target/se endurece (magia)./AC baja 2.
+ddc1c|El cuerpo de @target/se endurece (magia)./AC baja 4.
+ddc9c|@target/AC baja 2.
+ddd1c|@target/AC baja 4.
+ddd9c|@target/se mueve mas rapido.
+dde1c|El ataque de/@target aumenta.
+dde9c|@target/resiste mejor/los hechizos.
+ddf1c|@target activa las/habilidades pasivas/con mas facilidad.
+ddf9c|@target hace combos/con mas facilidad.
+de01c|@target/obtiene poder de/curacion de PV.
+de09c|@target es inmune a/silencio, sueno,/paralisis y piedra.
+de11c|@action_1 se/mueven mas rapido.
+de19c|El cuerpo de @target/se endurece (magia)./AC baja 10.
+de59c|@target/AC sube 2.
+de61c|@target/AC sube 4.
+de69c|@target/es mas vulnerable/a los hechizos.
+de71c|@target/se mueve mas lento.
+de79c|@target/se mueve mucho/mas lento.
+de81c|@target pierde un/poco de resistencia/a los elementos.
+de89c|@target pierde/resistencia a los/elementos.
+de91c|@target/queda agotado.
+df51c|Aparece un monstruo.
+df59c|El monstruo te ataca/por sorpresa.
+df61c|El monstruo aun no/se ha dado cuenta.
+df69c|@action/provoca con un/aire burlon.
+df71c|@action/provoca con un/aire muy insolente.
+df79c|@action se vuelve un/guardian y carga con/el dolor de todos.
+df81c|@action/se protege.
+df89c|@action no puede/lanzar hechizos/por el silencio.
+df91c|@action se queda/paralizado de miedo.
+df99c|@action se muestra/timido y se/retuerce.
+dfa1c|@action no puede/moverse por el/fuerte impacto.
+dfa9c|@action adopta una/postura defensiva.
+dfb1c|@action adopta una/postura de hierro y/resiste al monstruo.
+dfb9c|Has aniquilado a los/monstruos.
+dfc1c|Los supervivientes/ganan @expＥＸＰ.
+dfc9c|Obtienes @moneyＧＰ.
+dfd1c|@action y los/demas huyen.
+dfd9c|@action/huye a toda prisa.
+dfe1c|@action/huye.
+dfe9c|Huyes con exito.
+dff1c|Los nervios te hacen/tropezar.
+dff9c|Pero te cierran el paso.
+e001c|Pero no logras huir.
+e009c|No logras huir.
+e011c|***Mensaje de error***
+e019c|El grupo ha sido/aniquilado.
+e021c|Mision cumplida:/otros @expＥＸＰ.
+e029c|A @action le bajan/@damage niveles!
+e0e9c|A combatir!
+e0f1c|Lo logras.
+e101c|Causa dano.
+e111c|Decapita!
+e119c|Muere.
+e121c|Altera su estado.
+e129c|Causa dano extra.
+e171c|Debilitacion lograda.
+e189c|Recupera PV.
+e199c|Resurreccion lograda.
+e1a1c|Resurreccion fallida.
+e1a9c|Cura estados alterados.
+e1b1c|No cura el estado.
+e1b9c|Mejora lograda.
+e1c1c|Mejora fallida.
+e1c9c|Debilitacion fallida.
+e1d1c|La habilidad se acaba.
+e1d9c|No altera el estado.
+e1e1c|Combo activado!
+e1f1c|No se pudo alterar.
+e211c|Pero no pudo huir!
+e219c|Contraataque!
+e231c|El monstruo muere.
+e239c|Clon activado!
+e241c|Rechaza el hechizo/del monstruo!
+e251c|El hechizo se acaba.
+e259c|Desaparecen los/estados alterados!
+e269c|Vaya! Ha muerto!
+e271c|Sopla un viento suave.
+e279c|Cae una luz sagrada.
+e281c|Revive por un milagro!
+e289c|Una fuerza rara crece.
+e291c|Tajo certero!
+e299c|Altera su estado!
+e2a1c|Pasiva activada!
+e361c|@action/usa @skill.
+e369c|@action usa/@skill contra/@target.
+e371c|@target se asusta/ante el golpe de/@action y huye.
+e379c|@target se acobarda/ante la imponente/fuerza de @action.
+e381c|Llamas envuelven a/@action. Lluvia de/fuego sobre @target.
+e389c|Frio envuelve a/@action. Lluvia de/hielo sobre @target.
+e391c|Rayos salen de @action./Flechas de trueno/caen sobre @target.
+e399c|@action resplandece./@target queda/envuelto en luz.
+e3a1c|@action se une a la/oscuridad y su poder/ataca a @target.
+e3a9c|@action ataca a/@target una y otra/vez sin parar.
+e3b1c|@action golpea a/@target sin cesar/hasta hacerlo polvo.
+e3b9c|@action unta el/veneno preparado en/@target.
+e3c1c|@action frota con/fuerza el veneno en/@target.
+e3c9c|@action espolvorea/polvo paralizante/sobre @target.
+e3d1c|@action golpea a/@target con la/parte plana del arma.
+e3d9c|Rapido como el rayo,/@action golpea a/@target con el arma.
+e3e1c|@action/decapita a/@target.
+e3e9c|@action decapita a/@target con una/limpieza perfecta.
+e3f1c|@action rompe los/huesos de @target y/reduce su evasion.
+e3f9c|@action rompe los/huesos de @target a/fondo. Evasion baja.
+e401c|Sigue @action con/un ataque en cadena!
+e409c|@action golpea a/@target con el/escudo.
+e411c|@action golpea con/el escudo a @target/con toda su fuerza.
+e419c|@action embiste/a @target con/el cuerpo.
+e421c|@action embiste con/todo el cuerpo a/@target.
+e429c|@action saca fuerzas/y lanza @skill/contra @target!
+e431c|@action se acerca/a @target por la/espalda: @skill.
+e439c|@action se cuela/a espaldas de @target:/@skill!
+e441c|@action descarga de/golpe toda su fuerza/sobre @target.
+e449c|@action usa el poder/del dios del fuego:/@skill.
+e451c|@action usa el poder/de la fiera del trueno:/@skill.
+e459c|@action se lanza a/un ataque suicida./@target tiembla.
+e461c|@action se oculta/en la sombra y se/acerca: @skill.
+e469c|@action da un sermon/a @target.
+e471c|@action reza por/la seguridad de/@target.
+e479c|@action pule su/tecnica.
+e481c|@action descubre una/fuente de magia.
+e489c|@action cabalga la/corriente magica.
+e491c|Los primeros auxilios/reponen fuerzas.
+e499c|La sangre de @action/llama al Fenix sobre/los caidos.
+e4a1c|El Fenix libera su/magia de resurreccion!
+e4a9c|Magia brota en ti./El proximo hechizo/no gasta usos.
+e4b1c|@action roba/@changeＧＰ a/@target.
+e4b9c|@action se esconde.
+e4c1c|Los monstruos no/podran atacarte/por un tiempo.
+e4c9c|Durante @turn turnos,/ganas ataque a costa/de tu defensa.
+e4d1c|@action examina/a @target con/atencion.
+e4d9c|@target es de tipo/@type_1 y @type_2.
+e4e1c|@target es de tipo/@type_1.
+e4e9c|@action crea un clon.
+e4f1c|El clon de @action/recibe el ataque de/@target y se disipa.
+e4f9c|...o eso parecia.
+e501c|@action se adelanta/y el ataque de/@target se cancela.
+e509c|El uso de @skill/no se reduce.
+e511c|@action arrebata/@changeＧＰ a/@target.
+e519c|Ademas, dano extra/de fuego: @damage.
+e521c|Ademas, dano extra/de hielo: @damage.
+e529c|Ademas, dano extra/de rayo: @damage.
+e531c|Ademas, dano extra/de luz: @damage.
+e539c|Ademas, dano extra/de sombra: @damage.
+e541c|@action se acerca/a @target/a escondidas.
+e549c|@action se acerca/a @target/en silencio.
+e591c|@action_1 y @action_2/activan @skill!
+e599c|@action_1, @action_2 y/@action_3 activan/@skill!
+e5a1c|Cae una lluvia de/fuego y tajos.
+e5a9c|Un duo de fuego y/magia resuena.
+e5b1c|Cuchillas de hielo/caen sin fin.
+e5b9c|Un duo de frio y/magia resuena.
+e5c1c|Truena y cuchillas/sin fin sacuden/la tierra.
+e5c9c|Un duo de rayos y/magia resuena.
+e5d1c|Fuerzas de elementos/opuestos recorren el/laberinto.
+e5d9c|Dos fuerzas crean/una potente salva.
+e5e1c|Una lluvia venenosa/se disipa.
+e5e9c|Golpes afilados/desgarran al enemigo.
+e5f1c|La Fortuna sonrie.
+e5f9c|Flores de fuego/explotan por doquier.
+e601c|El fuego del Fenix/arde con fuerza.
+e609c|Cuchillas de hielo/infinitas caen.
+e611c|La sonrisa de la/Reina de Hielo congela/todo por completo.
+e619c|Un tornado con una/esfera de rayos corre.
+e621c|El trueno ruge como/el rugido del rey/de las bestias.
+e629c|Un rayo del cielo/derrama sangre/impura.
+e631c|La guadana de la/muerte desciende.
+e639c|La oscuridad se/mueve y devora/carne y sangre.
+e641c|Todo se deshace y/nace un campo/de fuerzas caoticas.
+e649c|Una danza de espadas/de dioses guerreros.
+e651c|Cae un gran poder!
+e659c|La magia contrae/el calor.
+e661c|Rayos de calor se/cruzan y abrasan.
+e669c|El espacio se curva y/surge una gravedad/enorme.
+e671c|Las puertas del/infierno se abren.
+e679c|Una plaga se propaga/por los animales.
+e681c|Los restos de @kill/monstruos yacen/esparcidos por ahi.
+e861c|@s muere.
+e889c|Las llamas te abrasan.

@@ -1,6 +1,6 @@
 # Wizardry DS ES: aplica cortos.json ({"archivo|id": texto}) a mensajes ev, caja 20x3.
 import sys,re,json;sys.path.insert(0,'/home/claude/tools')
-TOK=re.compile(r'\\[A-Za-z]+\d*|@[A-Za-z]+')
+TOK=re.compile(r'\\[A-Za-z]+\d*|@[A-Za-z0-9_]+')
 vis=lambda s:len(TOK.sub('',s))
 def fw(s): return ''.join('\u3000' if c==' ' else chr(ord(c)+0xFEE0) if '!'<=c<='~' and c!='"' else c for c in s)
 def fwtext(s):

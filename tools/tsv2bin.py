@@ -1,5 +1,5 @@
 import re
-TOK=re.compile(r'(\\[A-Za-z]+\d*|@[A-Za-z]+)')
+TOK=re.compile(r'(\\[A-Za-z]+\d*|@[A-Za-z0-9_]+)')
 def to_fullwidth(text):
     out=[]; pos=0
     for m in TOK.finditer(text):

@@ -1,0 +1,170 @@
+e73d8|Vence en 5 turnos
+e7406|Vence en 3 turnos
+e7434|Vence este turno
+e7462|PV 30% al final
+e7490|PV 50% al final
+e74be|Sin magia de fuego
+e74ec|Sin magia de hielo
+e751a|Sin magia de rayo
+e7548|Sin magia de luz
+e7574|\nSin magia oscura
+e75a4|Sin atacar
+e75d2|Sin magia de mago
+e7600|Sin hechizo clerigo
+e762e|Sin magia alquimia
+e765c|Sin magia de dano
+e768a|Sin hechizos
+e76b8|Sin hab. activas
+e76e6|Sin usar objetos
+e7714|Sin curar PV
+e7742|Sin protegerse
+e7770|Activa un combo
+e779e|No cortar cabezas
+e77cc|Sin bajas aliadas
+e77fa|No dejes huir
+e792c|Jefe
+e7934|Animal
+e793c|Semihumano
+e7944|Insecto
+e794c|Demonio
+e7954|Gigante
+e795c|Bestia
+e7964|Humano
+e796c|No-muerto
+e7974|Magico
+e7980|Dragon
+e7e6c|Mago
+e7e78|Clerigo
+e7e80|Alquimista
+e860c|Ay!
+e862c|El grupo muere.
+e863c|@s se petrifica.
+e8650|Obtienes @s.
+e8664|Obtienes @dＧＰ.
+e867c|Sonido borrado.
+e8694|Un escalofrio/te recorre!?
+e86ac|Sale gas toxico!
+e86c4|Te paralizas/del golpe!
+e86dc|Te atraviesan/unos pinchos!
+e86f4|Estalla una/bola de fuego!
+e870c|@s se envenena.
+e8724|Se oye algo/moverse.
+e873c|Sale gas/petrificante!
+e8754|Una luz extrana/te envuelve.
+e876c|@s ya se/mueve de nuevo.
+e8784|Se acaba el sigilo.
+e87a0|Se acaba el olor/del saquito.
+e87bc|La luz magica/se apaga.
+e87d8|La luz magica/se apaga.
+e87f4|Se acaba el sigilo.
+e8810|Se acaba el olor/del saquito.
+e882c|Memoria borrada.
+e8848|Una gran guadana/te desgarra.
+e8864|No se abre ni/tirando ni empujando!
+e8880|Algo lo atasca/y no se abre!
+e88b8|Una roca enorme/te aplasta.
+e88d4|El muro cae y/ya se puede pasar.
+e88f4|Estas dentro/de la roca.
+e8918|El veneno mata/a @s.
+f1c48|A: Aceptar
+f1c98|L: Aceptar
+f1d0c|X: Campamento
+f1d20|X: Campamento
+f1ef0|B: Cancelar
+f1f08|L: Paso izq.
+f1f38|R: Cancelar
+f1f50|Y: Paso der.
+f1f68|A: Paso izq.
+f370c|Y: Pantalla
+f3728|Izq-Der: girar
+f3744|B: Pantalla
+f4004|Arr-Abj: mover
+f4020|Arr-Abj: mover
+f7554|『Piedra del futuro』
+f75b8|Algo pesado se mueve bajo tierra.
+1085a0|Combate
+1085a8|Equipo
+1085b0|Escaleras
+1085b8|Combate
+1085c0|Formacion
+1085c8|Cambio clase
+1085d0|Puertas y llaves
+1085d8|Objetos
+1085e4|Puertas raras
+1085f0|Muros rotos
+1085fc|Rocas rodantes
+108608|Campamento
+108614|Interruptor
+108620|Golem
+10862c|Mazmorra
+108644|Posada
+108650|Ascensor
+10865c|Zonas especiales
+10866c|Hechizos/hab.
+10867c|Formar grupo
+10868c|Tienda Modamas
+10869c|Identificar
+1086bc|Modo FAST
+1086cc|Punto de guardado
+1086dc|Templo Quopati
+1086ec|Taberna Ishtar
+108700|Trampas
+108730|Cofres de monstruos
+108748|Mision y combos
+108958|Consulta los TIPS.
+108974|Consulta tu historial de aventura.
+108da8|Consulta los monstruos derrotados.
+108f58|Historial
+108f64|Bestiario
+108f80|Elige un monstruo.
+1090a8|Ninguno
+1090b0|No-muerto
+1090b8|Bestia
+1090c0|Autodestr.
+1090c8|Insecto
+1090d0|Sueno
+1090d8|Paralisis
+1090e0|Humano
+1090e8|Ceguera
+1090f0|Jefe
+1090f8|Miedo
+109100|Encanto
+109108|Ninguno
+109110|Enfermedad
+109118|Animal
+109120|Semihumano
+109128|Petrificac.
+109130|Demonio
+109138|Gigante
+109140|Silencio
+109148|Especial
+109150|Aliento
+109158|Moneda
+109160|Aliento fuego
+10916c|Aliento hielo
+109178|Embestida
+109184|Aliento rayo
+109190|Aliento luz
+10919c|Sin elemento
+1091a8|Magico
+1091b4|Aliento sombra
+1091c0|Aliento veneno
+1091cc|Protegerse
+1091d8|Llamar aliados
+1091e4|Autokill
+1091f0|Anula hechizos
+109200|Anula estados
+109210|Drenar energia
+d0ff0|Empezar?/Seguro?
+f1f80|R: Paso der.
+f36f0|Izq-Der: girar
+f9310|No equip.
+f931c|Equipado
+f934c|No apto
+f9358|Apto
+f9360|Aprendido
+d0f98|Cleri
+d0fa4|Mago
+d0fb4|Alquimista
+f6244|<Nada>
+f6458|<Nada>

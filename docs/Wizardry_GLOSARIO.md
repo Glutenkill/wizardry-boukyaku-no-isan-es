@@ -1,0 +1,12 @@
+# Glosario Wizardry: Boukyaku no Isan (ES)
+- Clases: Guerrero(戦) Ladron(盗) Samurai(侍) Ninja(忍) Senor/Lord(ロ) Mago(魔) Clerigo(僧) Obispo(ビ) Alquimista(錬) Ranger(レ)
+- Dano, Usos (Us), CA (clase de armadura), PV, GP
+- Hechizos: Congelacion profunda, Bomba de fuego, Derretir armadura, Pantalla magica, Curacion media total...
+- Habilidades: Golpe veloz, Cazatesoros, Iniciativa, Contraataque, Matamuertos, Matadragones...
+- Abreviaturas en descripciones: c/ = contra, 2 manos, Dist = a distancia, Cl = clases
+- Nombres de personajes se dejan en japones.
+- UI: Aceptar, Volver, Campar, Subir/Bajar/Abrir/Mirar/Pulsar, Veloz, Pant. sup, Si/No, Nuevo: NUEVA PARTIDA / CONTINUAR / OPCIONES / LOGROS.
+- Ciudad: Taberna de Ishtar, Tienda Modamas, Posada, Templo Kobati, Plaza Fertil, Ascensor, Entrada Laberinto.
+- Camp: Estado/Objetos/Equipo/Habilid./Formac./Hechizos, Gestion objetos, Reactivos.
+- Combate: Atacar, Magia, Defender, Huir, RAPIDO. Monstruos: ver tools/tr_monsters.py.
+- Porkul (antes Porkle). Monje G. = Monje guerrero (nombre en cajas).
