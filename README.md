@@ -9,6 +9,11 @@ Traducido por Glutenkill.
 - `traduccion/`: diccionarios de traduccion por archivo (`tr_*.py`), la tabla de nombres (`tr_names.txt`) y las cadenas del ejecutable (`packed_es.txt`, `slots_es.txt`).
 - `tools/`: incluye tambien los scripts de graficos (`name_gfx*.py`) y de tablas/nombres (`arm9_names.py`, `name_tbl.py`).
 
+## Capturas
+
+![Titulo](docs/img/titulo.png)
+![Opciones](docs/img/opciones.png)
+
 ## Estado
 Traduccion completa: mensajes, objetos, hechizos, habilidades, combos, clases y razas, tablas de nombres (monstruos y objetos sin identificar), cadenas del ejecutable y graficos (menus, rotulos, tutoriales, creacion de personaje, banners). Los nombres de los personajes se mantienen en japones. Ultima prueba: v53.
 

@@ -16,7 +16,7 @@ def build25(rom):
     t=Tx('data/achievement/a_mbg_002.5tx.lz7')
     bar=(10,180,40,189)
     inpaint(t,bar,lambda c:lum(c)>500,3)
-    draw(t,10,180,38,189,'AYUDA',t.near((255,255,255)),None,smax=9,smin=6,align='l')
+    tiny(t,9,182,'AYUDA',t.near((255,255,255)))
     t.save(rom)
 def build26(rom):
     t=Tx('data/battle/b_bas_u000.5tx.lz7')
@@ -84,3 +84,17 @@ def build28(rom):
     for y in range(93,106):
         for x in range(41,101): o.sp(x,y,7)
     _txt(o,42,94,99,105,'PARAMETROS',15,smax=10,smin=6);o.save(rom)
+def build29(rom):
+    t=Tx('data/title/op/op_bas_u000.5tx.lz7')
+    inpaint(t,(95,66,116,78),lambda c:lum(c)>500,3)
+    tiny(t,97,69,'INFO',t.near((255,255,255)))
+    t.save(rom)
+
+F35={'I':['111','010','010','010','111'],'N':['110','101','101','101','101'],'F':['111','100','110','100','100'],'O':['010','101','101','101','010'],'A':['010','101','111','101','101'],'Y':['101','101','010','010','010'],'U':['101','101','101','101','111'],'D':['110','101','101','101','110']}
+def tiny(t,x0,y0,txt,col):
+    x=x0
+    for ch in txt:
+        for r,row in enumerate(F35[ch]):
+            for c,v in enumerate(row):
+                if v=='1': t.s_(x+c,y0+r,col)
+        x+=4
