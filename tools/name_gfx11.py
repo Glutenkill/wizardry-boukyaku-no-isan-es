@@ -86,5 +86,5 @@ def build31(rom):
                 for c,v in enumerate(row):
                     if v=='1': t.s_(x+c,y0+r,dark)
             x+=4
-    tiny(50,105,'HAB.');tiny(77,105,'OBJ.')
+    tiny(50,105,'HAB.');tiny(81,105,'OBJ')
     t.save(rom)

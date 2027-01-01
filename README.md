@@ -13,9 +13,9 @@ ROM original (japonesa, High Road) - tamano 67108864 bytes:
 - SHA-1: 9a65a599871dce5cf0c07f7e545c592ed41109a9
 
 ROM parcheada (v1.1) - tamano 67108864 bytes:
-- CRC32: 0AD5E256
-- MD5: 9b16526880974309cb60a94d0f6c3eef
-- SHA-1: d26e7322bec06478bd7730f4e8f55a87cca58f0e
+- CRC32: 5C021665
+- MD5: fd842ee1d6741606489f8cd36185ad7b
+- SHA-1: b94e4b3e3965c74c6630cb03406045e9200272e2
 
 ## Contenido
 - `tools/`: herramientas de descompresion LZ77, lectura de NitroFS, parcheo de mensajes y de la tabla de nombres.
