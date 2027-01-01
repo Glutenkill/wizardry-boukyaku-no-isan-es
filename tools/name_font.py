@@ -104,3 +104,13 @@ if __name__=='__main__':
     rep(rom,'data/message/town_msg.txt.lz7',[('La mayoria ni roza\nese pasado y acaba\nsus dias sin mas.','La mayoría ni roza\nese pasado y acaba\nsus días sin más.')])
     rep(rom,'data/message/ev/town_0_1_3.txt.lz7',[('Ay! Te paras en\nmedio y chocas con\nla gente!','¡Ay! Te paras en\nmedio y chocas con\n¡la gente! ¿Qué, piñón? ü')])
     open(sys.argv[2],'wb').write(rom)
+def build8(rom):
+    """lcfonts8 (7x7): sin sitio para tildes; los codigos acentuados dibujan la letra base."""
+    FN='data/font/lcfonts8.nftr.lz7'
+    d=bytearray(rompatch.get_dec(rom,FN))
+    O=[i for i in range(len(d)-4) if d[i:i+4]==b'PAMC' and struct.unpack_from('<H',d,i+8)[0]==0xff01][0]
+    c0=0xff01
+    gi=lambda c:struct.unpack_from('<H',d,O+20+2*(c-c0))[0]
+    for ch,code in (('a',0xff3e),('e',0xff40),('i',0xff5b),('o',0xff5c),('u',0xff5d),('n',0xff03),('u',0xff04),('?',0xff02),('!',0xff07)):
+        struct.pack_into('<H',d,O+20+2*(code-c0),gi(ord(ch)+0xfee0))
+    rompatch.put_file(rom,FN,bytes(d))

@@ -12,10 +12,10 @@ ROM original (japonesa, High Road) - tamano 67108864 bytes:
 - MD5: d1eae75017e4a4c2f336e558eade50a2
 - SHA-1: 9a65a599871dce5cf0c07f7e545c592ed41109a9
 
-ROM parcheada (v1.0) - tamano 67108864 bytes:
-- CRC32: 0CF0DC58
-- MD5: 139c86f10d37a0362381216a21dc1134
-- SHA-1: 16760d9abfdf877fd91e1f87b36956776d444336
+ROM parcheada (v1.1) - tamano 67108864 bytes:
+- CRC32: 0AD5E256
+- MD5: 9b16526880974309cb60a94d0f6c3eef
+- SHA-1: d26e7322bec06478bd7730f4e8f55a87cca58f0e
 
 ## Contenido
 - `tools/`: herramientas de descompresion LZ77, lectura de NitroFS, parcheo de mensajes y de la tabla de nombres.
@@ -30,7 +30,7 @@ ROM parcheada (v1.0) - tamano 67108864 bytes:
 ![Menu](docs/img/4_menu.png)
 
 ## Estado
-Traduccion completa: mensajes, objetos, hechizos, habilidades, combos, clases y razas, tablas de nombres (monstruos y objetos sin identificar), cadenas del ejecutable y graficos (menus, rotulos, tutoriales, creacion de personaje, banners). Los nombres de los personajes se mantienen en japones. Version actual: v1.0 (con tildes y enye).
+Traduccion completa: mensajes, objetos, hechizos, habilidades, combos, clases y razas, tablas de nombres (monstruos y objetos sin identificar), cadenas del ejecutable y graficos (menus, rotulos, tutoriales, creacion de personaje, banners). Los nombres de los personajes se mantienen en japones. Version actual: v1.1 (con tildes y enye tambien en los textos de combate).
 
 ## Documentacion
 - `docs/WIZARDRY_MEMORIA_TECNICA.md`: formatos, herramientas y limites medidos de las cajas de texto.
